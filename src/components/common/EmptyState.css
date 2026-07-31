@@ -1,0 +1,25 @@
+/* Empty State Component Styles */
+.zp-empty-state {
+  background-color: #FFFFFF;
+  border-radius: 1.5rem; /* 24px */
+  border: 1px dashed #CBD5E1;
+  padding: 3rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.02);
+}
+
+.zp-empty-icon-box {
+  width: 72px;
+  height: 72px;
+  border-radius: 1.25rem;
+  background-color: #ECFDF5;
+  color: #10B981;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}

@@ -1,0 +1,393 @@
+/* ==========================================================
+   Admin Donations Page
+========================================================== */
+
+.admin-donations-page{
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+    padding:.5rem 0;
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.admin-donations-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.admin-donations-title{
+    font-size:1.9rem;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    color:#0f172a;
+}
+
+.admin-donations-description{
+    margin-top:.35rem;
+    font-size:.875rem;
+    font-weight:500;
+    color:#64748b;
+}
+
+.admin-donations-count{
+    align-self:flex-start;
+    flex-shrink:0;
+
+    padding:.35rem .85rem;
+
+    border:1px solid #a7f3d0;
+    border-radius:9999px;
+
+    background:#ecfdf5;
+    color:#065f46;
+
+    font-size:.75rem;
+    font-weight:700;
+}
+
+/* ==========================================================
+   Filter Card
+========================================================== */
+
+.admin-donations-filter-card{
+    padding:1rem;
+    background:#ffffff;
+    border:1px solid #e2e8f0;
+    border-radius:1rem;
+    box-shadow:0 1px 3px rgba(15,23,42,.08);
+}
+
+.admin-donations-filter{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* ==========================================================
+   Search Box
+========================================================== */
+
+.admin-donations-search{
+    position:relative;
+    width:100%;
+}
+
+.admin-donations-search-icon{
+    position:absolute;
+    top:50%;
+    left:.75rem;
+    width:1rem;
+    height:1rem;
+    color:#94a3b8;
+    transform:translateY(-50%);
+}
+
+.admin-donations-search-input{
+    width:100%;
+
+    padding:.6rem 1rem .6rem 2.3rem;
+
+    border:1px solid #e2e8f0;
+    border-radius:.85rem;
+
+    background:#f8fafc;
+
+    font-size:.75rem;
+    font-weight:500;
+    color:#1e293b;
+
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
+
+.admin-donations-search-input:focus{
+    outline:none;
+    border-color:#10b981;
+    box-shadow:0 0 0 3px rgba(16,185,129,.15);
+}
+
+.admin-donations-search-input::placeholder{
+    color:#94a3b8;
+}
+
+/* ==========================================================
+   Filter Select
+========================================================== */
+
+.admin-donations-select{
+    width:100%;
+
+    padding:.6rem .9rem;
+
+    border:1px solid #e2e8f0;
+    border-radius:.85rem;
+
+    background:#f8fafc;
+
+    font-size:.75rem;
+    font-weight:500;
+    color:#334155;
+
+    cursor:pointer;
+}
+
+.admin-donations-select:focus{
+    outline:none;
+    border-color:#10b981;
+}
+
+/* ==========================================================
+   Table Card
+========================================================== */
+
+.admin-donations-table-card{
+    padding:0;
+    overflow:hidden;
+
+    background:#ffffff;
+
+    border:1px solid #e2e8f0;
+    border-radius:1rem;
+
+    box-shadow:0 1px 3px rgba(15,23,42,.08);
+}
+
+.admin-donations-table-wrapper{
+    overflow-x:auto;
+}
+
+/* ==========================================================
+   Table
+========================================================== */
+
+.admin-donations-table{
+    width:100%;
+    border-collapse:collapse;
+    text-align:left;
+    font-size:.75rem;
+}
+
+.admin-donations-table-head{
+    background:#f8fafc;
+    border-bottom:1px solid #e2e8f0;
+}
+
+.admin-donations-table-head th{
+    padding:.9rem 1rem;
+
+    font-size:.625rem;
+    font-weight:800;
+
+    text-transform:uppercase;
+    letter-spacing:.08em;
+
+    color:#64748b;
+}
+
+.admin-donations-action-header{
+    text-align:right;
+}
+/* ==========================================================
+   Table Body
+========================================================== */
+
+.admin-donations-table-body{
+    font-weight:500;
+    color:#334155;
+}
+
+.admin-donations-table-row{
+    transition:background-color .25s ease;
+}
+
+.admin-donations-table-row:hover{
+    background:#f8fafc;
+}
+
+.admin-donations-cell{
+    padding:.9rem 1rem;
+    vertical-align:middle;
+}
+
+/* ==========================================================
+   Donation Information
+========================================================== */
+
+.admin-donations-food-title{
+    font-size:.875rem;
+    font-weight:800;
+    color:#0f172a;
+}
+
+.admin-donations-food-meta{
+    display:block;
+    margin-top:.2rem;
+    font-size:.625rem;
+    font-weight:700;
+    color:#94a3b8;
+}
+
+.admin-donations-donor{
+    font-weight:700;
+    color:#1e293b;
+}
+
+.admin-donations-location{
+    margin-top:.2rem;
+    font-size:.6875rem;
+    color:#94a3b8;
+}
+
+.admin-donations-ngo{
+    font-weight:700;
+    color:#0f172a;
+}
+
+.admin-donations-volunteer{
+    font-weight:700;
+    color:#047857;
+}
+
+/* ==========================================================
+   Status Badge
+========================================================== */
+
+.admin-donations-status{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:.2rem .7rem;
+
+    border-radius:999px;
+    border:1px solid;
+
+    font-size:.625rem;
+    font-weight:700;
+}
+
+.admin-donations-status-completed{
+    background:#d1fae5;
+    color:#065f46;
+    border-color:#a7f3d0;
+}
+
+.admin-donations-status-transit{
+    background:#fef3c7;
+    color:#92400e;
+    border-color:#fde68a;
+}
+
+.admin-donations-status-pending{
+    background:#f1f5f9;
+    color:#475569;
+    border-color:#cbd5e1;
+}
+
+/* ==========================================================
+   Action Button
+========================================================== */
+
+.admin-donations-action-cell{
+    padding:.9rem 1rem;
+    text-align:right;
+}
+
+.admin-donations-action-button{
+    display:inline-flex;
+    align-items:center;
+    gap:.3rem;
+
+    padding:.45rem .8rem;
+
+    border-radius:.6rem;
+
+    background:#f1f5f9;
+    color:#334155;
+
+    font-size:.75rem;
+    font-weight:700;
+    text-decoration:none;
+
+    transition:
+        background-color .25s ease,
+        transform .25s ease;
+}
+
+.admin-donations-action-button:hover{
+    background:#e2e8f0;
+    transform:translateY(-1px);
+}
+
+.admin-donations-action-icon{
+    width:.9rem;
+    height:.9rem;
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (min-width:640px){
+
+    .admin-donations-filter{
+        flex-direction:row;
+    }
+
+    .admin-donations-search{
+        width:20rem;
+    }
+
+    .admin-donations-select{
+        width:auto;
+        min-width:170px;
+    }
+
+    .admin-donations-count{
+        align-self:auto;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .admin-donations-title{
+        font-size:1.6rem;
+    }
+
+    .admin-donations-header{
+        flex-direction:column;
+    }
+
+}
+
+@media (max-width:640px){
+
+    .admin-donations-table{
+        min-width:850px;
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .admin-donations-table-row,
+    .admin-donations-action-button,
+    .admin-donations-search-input{
+        transition:none;
+    }
+
+}

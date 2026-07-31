@@ -1,0 +1,1090 @@
+/*==========================================================
+    BENEFICIARIES PAGE
+    ZeroPlate AI
+==========================================================*/
+
+:root{
+
+    --primary:#10B981;
+    --primary-dark:#059669;
+
+    --primary-light:#ECFDF5;
+
+    --blue:#2563EB;
+
+    --blue-light:#EFF6FF;
+
+    --orange:#F59E0B;
+
+    --orange-light:#FEF3C7;
+
+    --red:#EF4444;
+
+    --red-light:#FEF2F2;
+
+    --text:#0F172A;
+
+    --text-light:#64748B;
+
+    --border:#E2E8F0;
+
+    --background:#F8FAFC;
+
+    --white:#FFFFFF;
+
+}
+
+
+/*==========================================================
+    PAGE
+==========================================================*/
+
+.beneficiary-page{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+    padding:10px 0 30px;
+
+}
+
+
+/*==========================================================
+    HEADER
+==========================================================*/
+
+.beneficiary-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:32px;
+
+    flex-wrap:wrap;
+
+}
+
+.beneficiary-header-left{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+}
+
+.beneficiary-header-icon{
+
+    width:60px;
+
+    height:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:18px;
+
+    background:var(--primary-light);
+
+    color:var(--primary-dark);
+
+    border:1px solid #D1FAE5;
+
+    flex-shrink:0;
+
+}
+
+.beneficiary-header-text{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.beneficiary-header h1{
+
+    font-size:32px;
+
+    font-weight:800;
+
+    color:var(--text);
+
+    letter-spacing:-0.02em;
+
+}
+
+.beneficiary-header p{
+
+    margin-top:8px;
+
+    max-width:620px;
+
+    color:var(--text-light);
+
+    line-height:1.8;
+
+    font-size:15px;
+
+}
+
+
+/*==========================================================
+    ADD BUTTON
+==========================================================*/
+
+.beneficiary-add-btn{
+
+    height:48px !important;
+
+    padding:0 22px !important;
+
+    border-radius:14px !important;
+
+    background:var(--primary-dark) !important;
+
+    color:white !important;
+
+    font-weight:600 !important;
+
+    box-shadow:
+
+        0 12px 30px rgba(16,185,129,.18);
+
+    transition:.25s ease;
+
+}
+
+.beneficiary-add-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+
+        0 18px 35px rgba(16,185,129,.25);
+
+}
+
+
+/*==========================================================
+    SEARCH CARD
+==========================================================*/
+
+.beneficiary-search-card{
+
+    border-radius:22px !important;
+
+    border:1px solid var(--border) !important;
+
+    box-shadow:
+
+        0 6px 22px rgba(15,23,42,.05) !important;
+
+    padding:22px !important;
+
+}
+
+.beneficiary-search-wrapper{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:24px;
+
+    flex-wrap:wrap;
+
+}
+
+
+/*==========================================================
+    SEARCH INPUT
+==========================================================*/
+
+.beneficiary-search-box{
+
+    position:relative;
+
+    width:430px;
+
+    max-width:100%;
+
+}
+
+.beneficiary-search-icon{
+
+    position:absolute;
+
+    top:50%;
+
+    left:18px;
+
+    transform:translateY(-50%);
+
+    color:#94A3B8;
+
+}
+
+.beneficiary-search-box input{
+
+    width:100%;
+
+    height:50px;
+
+    padding-left:48px;
+
+    padding-right:16px;
+
+    border-radius:15px;
+
+    border:1px solid var(--border);
+
+    background:var(--background);
+
+    font-size:14px;
+
+    transition:.25s;
+
+}
+
+.beneficiary-search-box input::placeholder{
+
+    color:#94A3B8;
+
+}
+
+.beneficiary-search-box input:focus{
+
+    outline:none;
+
+    border-color:var(--primary);
+
+    background:white;
+
+    box-shadow:
+
+        0 0 0 4px rgba(16,185,129,.08);
+
+}
+
+
+/*==========================================================
+    BENEFICIARY COUNT
+==========================================================*/
+
+.beneficiary-count{
+
+    font-size:14px;
+
+    color:var(--text-light);
+
+    white-space:nowrap;
+
+}
+
+.beneficiary-count strong{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:var(--text);
+
+    margin-right:6px;
+
+}
+
+
+/*==========================================================
+    GRID
+==========================================================*/
+
+.beneficiary-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+        repeat(auto-fit,minmax(420px,1fr));
+
+    gap:24px;
+
+}
+/*==========================================================
+    BENEFICIARY CARD
+==========================================================*/
+
+.beneficiary-card{
+
+    border:none !important;
+
+    border-radius:24px !important;
+
+    overflow:hidden;
+
+    background:var(--white);
+
+    box-shadow:
+        0 8px 24px rgba(15,23,42,.05);
+
+    transition:
+        transform .28s ease,
+        box-shadow .28s ease;
+
+    height:100%;
+
+}
+
+.beneficiary-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 18px 42px rgba(15,23,42,.10);
+
+}
+
+.beneficiary-card-body{
+
+    display:flex;
+
+    flex-direction:column;
+
+    height:100%;
+
+    padding:28px;
+
+}
+
+
+/*==========================================================
+    CARD HEADER
+==========================================================*/
+
+.beneficiary-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+}
+
+.beneficiary-top h2{
+
+    margin-top:14px;
+
+    font-size:22px;
+
+    font-weight:800;
+
+    color:var(--text);
+
+    line-height:1.35;
+
+    letter-spacing:-0.02em;
+
+}
+
+.beneficiary-type{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin-top:10px;
+
+    color:var(--text-light);
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+
+/*==========================================================
+    STATUS BADGE
+==========================================================*/
+
+.beneficiary-status{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:7px;
+
+    padding:8px 16px;
+
+    border-radius:999px;
+
+    background:var(--primary-light);
+
+    color:var(--primary-dark);
+
+    border:1px solid #A7F3D0;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    white-space:nowrap;
+
+}
+
+
+/*==========================================================
+    PRIORITY BADGES
+==========================================================*/
+
+.beneficiary-priority{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:8px 15px;
+
+    border-radius:999px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+}
+
+.priority-high{
+
+    background:var(--red-light);
+
+    color:var(--red);
+
+    border:1px solid #FECACA;
+
+}
+
+.priority-medium{
+
+    background:var(--orange-light);
+
+    color:#D97706;
+
+    border:1px solid #FCD34D;
+
+}
+
+
+/*==========================================================
+    LOCATION SECTION
+==========================================================*/
+
+.beneficiary-location{
+
+    margin-top:28px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    background:var(--background);
+
+}
+
+.location-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#334155;
+
+    font-weight:600;
+
+    font-size:15px;
+
+}
+
+.daily-food{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:9px 16px;
+
+    border-radius:999px;
+
+    background:var(--primary-light);
+
+    color:var(--primary-dark);
+
+    font-size:13px;
+
+    font-weight:700;
+
+}
+
+
+/*==========================================================
+    METRICS GRID
+==========================================================*/
+
+.beneficiary-metrics{
+
+    margin-top:26px;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+}
+
+.metric-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    background:var(--background);
+
+    border:1px solid var(--border);
+
+    transition:.25s;
+
+}
+
+.metric-card:hover{
+
+    border-color:#CBD5E1;
+
+    transform:translateY(-2px);
+
+}
+
+.metric-icon{
+
+    width:48px;
+
+    height:48px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:14px;
+
+    background:var(--primary-light);
+
+    color:var(--primary-dark);
+
+    flex-shrink:0;
+
+}
+
+.metric-icon.users{
+
+    background:var(--blue-light);
+
+    color:var(--blue);
+
+}
+
+.metric-card p{
+
+    margin:0;
+
+    font-size:13px;
+
+    color:var(--text-light);
+
+    font-weight:500;
+
+}
+
+.metric-card h3{
+
+    margin-top:5px;
+
+    font-size:21px;
+
+    font-weight:800;
+
+    color:var(--text);
+
+    letter-spacing:-0.02em;
+
+}
+/*==========================================================
+    CONTACT SECTION
+==========================================================*/
+
+.beneficiary-contact{
+
+    margin-top:28px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+.contact-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+.contact-label{
+
+    font-size:13px;
+
+    font-weight:600;
+
+    color:#94A3B8;
+
+    letter-spacing:.3px;
+
+}
+
+.contact-value{
+
+    font-size:15px;
+
+    font-weight:700;
+
+    color:var(--text);
+
+}
+
+.phone-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#334155;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.phone-box svg{
+
+    color:var(--primary-dark);
+
+}
+
+
+/*==========================================================
+    DIVIDER
+==========================================================*/
+
+.beneficiary-divider{
+
+    margin:28px 0 22px;
+
+    height:1px;
+
+    background:var(--border);
+
+}
+
+
+/*==========================================================
+    FOOTER
+==========================================================*/
+
+.beneficiary-footer{
+
+    margin-top:auto;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    align-items:center;
+
+}
+
+
+/*==========================================================
+    ACTION BUTTON
+==========================================================*/
+
+.beneficiary-request-btn{
+
+    height:48px !important;
+
+    padding:0 24px !important;
+
+    border-radius:14px !important;
+
+    font-weight:700 !important;
+
+    background:var(--primary-dark) !important;
+
+    color:white !important;
+
+    transition:.25s ease;
+
+    box-shadow:
+
+        0 10px 25px rgba(16,185,129,.20);
+
+}
+
+.beneficiary-request-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+
+        0 18px 35px rgba(16,185,129,.28);
+
+}
+
+
+/*==========================================================
+    EMPTY STATE
+==========================================================*/
+
+.beneficiary-empty{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:80px 24px !important;
+
+    border-radius:24px !important;
+
+    border:2px dashed var(--border) !important;
+
+    background:white !important;
+
+    box-shadow:none !important;
+
+}
+
+.beneficiary-empty-icon{
+
+    width:72px;
+
+    height:72px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#F1F5F9;
+
+    color:#94A3B8;
+
+    margin-bottom:22px;
+
+}
+
+.beneficiary-empty h2{
+
+    font-size:26px;
+
+    font-weight:800;
+
+    color:var(--text);
+
+    margin-bottom:10px;
+
+}
+
+.beneficiary-empty p{
+
+    max-width:520px;
+
+    line-height:1.8;
+
+    font-size:15px;
+
+    color:var(--text-light);
+
+}
+
+
+/*==========================================================
+    SMOOTH ANIMATIONS
+==========================================================*/
+
+.beneficiary-card,
+
+.metric-card,
+
+.beneficiary-add-btn,
+
+.beneficiary-request-btn,
+
+.beneficiary-search-box input{
+
+    transition:
+
+        all .25s ease;
+
+}
+
+
+/*==========================================================
+    SCROLLBAR (OPTIONAL)
+==========================================================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#F8FAFC;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#CBD5E1;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#94A3B8;
+
+}
+
+
+/*==========================================================
+    TABLET RESPONSIVE
+==========================================================*/
+
+@media (max-width:992px){
+
+    .beneficiary-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .beneficiary-search-wrapper{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .beneficiary-search-box{
+
+        width:100%;
+
+    }
+
+    .beneficiary-count{
+
+        text-align:left;
+
+    }
+
+    .beneficiary-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+/*==========================================================
+    MOBILE RESPONSIVE
+==========================================================*/
+
+@media (max-width:768px){
+
+    .beneficiary-card-body{
+
+        padding:22px;
+
+    }
+
+    .beneficiary-top{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .beneficiary-status{
+
+        align-self:flex-start;
+
+    }
+
+    .beneficiary-location{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .beneficiary-metrics{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .contact-row{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:8px;
+
+    }
+
+    .beneficiary-footer{
+
+        justify-content:stretch;
+
+    }
+
+    .beneficiary-request-btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}
+
+
+/*==========================================================
+    SMALL MOBILE
+==========================================================*/
+
+@media (max-width:480px){
+
+    .beneficiary-header h1{
+
+        font-size:28px;
+
+    }
+
+    .beneficiary-header p{
+
+        font-size:14px;
+
+    }
+
+    .beneficiary-header-icon{
+
+        width:54px;
+
+        height:54px;
+
+    }
+
+    .beneficiary-card-body{
+
+        padding:18px;
+
+    }
+
+    .metric-card{
+
+        padding:16px;
+
+    }
+
+    .beneficiary-empty{
+
+        padding:60px 20px !important;
+
+    }
+
+    .beneficiary-empty h2{
+
+        font-size:22px;
+
+    }
+
+}

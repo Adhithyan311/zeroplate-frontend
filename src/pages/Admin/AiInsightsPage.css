@@ -1,0 +1,419 @@
+/* ==========================================================
+   AI Insights Page
+========================================================== */
+
+.ai-insights-page{
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+    padding:.5rem 0;
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.ai-insights-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.ai-insights-title{
+    display:flex;
+    align-items:center;
+    gap:.6rem;
+    font-size:1.9rem;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    color:#0f172a;
+}
+
+.ai-insights-title-icon{
+    width:1.75rem;
+    height:1.75rem;
+    color:#059669;
+    animation:aiInsightsPulse 2s infinite;
+}
+
+.ai-insights-description{
+    margin-top:.35rem;
+    font-size:.875rem;
+    font-weight:500;
+    color:#64748b;
+}
+
+/* ==========================================================
+   AI Status
+========================================================== */
+
+.ai-insights-status{
+    display:flex;
+    align-items:center;
+}
+
+.ai-insights-status-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:.45rem;
+
+    padding:.35rem .9rem;
+
+    border:1px solid #a7f3d0;
+    border-radius:999px;
+
+    background:#ecfdf5;
+    color:#065f46;
+
+    font-size:.75rem;
+    font-weight:700;
+}
+
+.ai-insights-status-icon{
+    width:1rem;
+    height:1rem;
+    color:#059669;
+}
+
+/* ==========================================================
+   AI Banner
+========================================================== */
+
+.ai-insights-banner{
+    position:relative;
+    overflow:hidden;
+
+    padding:1.5rem;
+
+    border:1px solid rgba(16,185,129,.2);
+    border-radius:1.5rem;
+
+    background:linear-gradient(
+        90deg,
+        #0f172a 0%,
+        #022c22 50%,
+        #0f172a 100%
+    );
+
+    color:#ffffff;
+    box-shadow:0 12px 30px rgba(15,23,42,.15);
+}
+
+.ai-insights-banner::before{
+    content:"";
+    position:absolute;
+    top:-100px;
+    right:-100px;
+
+    width:220px;
+    height:220px;
+
+    border-radius:50%;
+    background:rgba(16,185,129,.08);
+
+    filter:blur(30px);
+}
+
+.ai-insights-banner-content{
+    position:relative;
+    z-index:2;
+
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+}
+
+.ai-insights-banner-text{
+    display:flex;
+    flex-direction:column;
+    gap:.55rem;
+}
+
+.ai-insights-banner-label{
+    display:block;
+
+    font-size:.75rem;
+    font-weight:800;
+
+    text-transform:uppercase;
+    letter-spacing:.08em;
+
+    color:#34d399;
+}
+
+.ai-insights-banner-title{
+    font-size:1.6rem;
+    font-weight:800;
+    color:#ffffff;
+}
+
+.ai-insights-banner-description{
+    max-width:42rem;
+
+    font-size:.8rem;
+    line-height:1.7;
+
+    color:#cbd5e1;
+}
+
+.ai-insights-banner-image{
+    width:5rem;
+    height:5rem;
+
+    object-fit:contain;
+    flex-shrink:0;
+
+    filter:drop-shadow(0 8px 16px rgba(0,0,0,.25));
+}
+
+/* ==========================================================
+   AI Cards Grid
+========================================================== */
+
+.ai-insights-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:1.25rem;
+}
+
+/* ==========================================================
+   Base Card
+========================================================== */
+
+.ai-insights-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:1.25rem;
+
+    border:1px solid;
+    border-radius:1rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 6px rgba(15,23,42,.06);
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+.ai-insights-card:hover{
+    box-shadow:0 10px 24px rgba(15,23,42,.10);
+}
+/* ==========================================================
+   Card Content
+========================================================== */
+
+.ai-insights-card-content{
+    display:flex;
+    flex-direction:column;
+    gap:.85rem;
+}
+
+.ai-insights-card-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:.75rem;
+}
+
+.ai-insights-card-tag{
+    display:inline-flex;
+    align-items:center;
+
+    padding:.2rem .65rem;
+
+    border:1px solid #e2e8f0;
+    border-radius:999px;
+
+    background:#ffffff;
+
+    font-size:.625rem;
+    font-weight:800;
+
+    text-transform:uppercase;
+    letter-spacing:.05em;
+
+    color:#334155;
+}
+
+.ai-insights-card-priority{
+    font-size:.75rem;
+    font-weight:700;
+    color:#475569;
+}
+
+.ai-insights-card-title{
+    font-size:1rem;
+    font-weight:800;
+    line-height:1.4;
+    color:#0f172a;
+}
+
+.ai-insights-card-description{
+    padding:.9rem;
+
+    border:1px solid #f1f5f9;
+    border-radius:.85rem;
+
+    background:rgba(255,255,255,.8);
+
+    font-size:.75rem;
+    font-weight:500;
+    line-height:1.7;
+
+    color:#334155;
+}
+
+/* ==========================================================
+   Card Footer
+========================================================== */
+
+.ai-insights-card-footer{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+
+    margin-top:1rem;
+    padding-top:1rem;
+
+    border-top:1px solid rgba(226,232,240,.7);
+}
+
+.ai-insights-action-button{
+    font-size:.75rem;
+    font-weight:700;
+}
+
+/* ==========================================================
+   Card Color Variants
+========================================================== */
+
+.ai-card-emerald{
+    border-color:#a7f3d0;
+    background:rgba(236,253,245,.6);
+}
+
+.ai-card-rose{
+    border-color:#fecdd3;
+    background:rgba(255,241,242,.65);
+}
+
+.ai-card-sky{
+    border-color:#bae6fd;
+    background:rgba(240,249,255,.65);
+}
+
+.ai-card-amber{
+    border-color:#fde68a;
+    background:rgba(255,251,235,.7);
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (min-width:768px){
+
+    .ai-insights-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .ai-insights-banner-content{
+        flex-direction:row;
+        align-items:center;
+        justify-content:space-between;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .ai-insights-title{
+        font-size:1.6rem;
+    }
+
+    .ai-insights-header{
+        flex-direction:column;
+    }
+
+    .ai-insights-status{
+        width:100%;
+    }
+
+}
+
+@media (max-width:640px){
+
+    .ai-insights-banner{
+        padding:1.25rem;
+    }
+
+    .ai-insights-banner-title{
+        font-size:1.35rem;
+    }
+
+    .ai-insights-banner-image{
+        width:4.25rem;
+        height:4.25rem;
+        align-self:center;
+    }
+
+    .ai-insights-card-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .ai-insights-card-footer{
+        justify-content:stretch;
+    }
+
+    .ai-insights-action-button{
+        width:100%;
+    }
+
+}
+
+/* ==========================================================
+   Animation
+========================================================== */
+
+@keyframes aiInsightsPulse{
+
+    0%{
+        transform:scale(1);
+        opacity:1;
+    }
+
+    50%{
+        transform:scale(1.08);
+        opacity:.85;
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .ai-insights-title-icon{
+        animation:none;
+    }
+
+    .ai-insights-card,
+    .ai-insights-action-button{
+        transition:none;
+    }
+
+}

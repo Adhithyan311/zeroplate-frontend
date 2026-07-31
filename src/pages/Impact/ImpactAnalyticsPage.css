@@ -1,0 +1,368 @@
+/* ==========================================================
+   Impact Analytics Page
+========================================================== */
+
+.impact-analytics-page{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+    padding:.5rem 0;
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.impact-header{
+    display:flex;
+    flex-direction:column;
+    gap:.5rem;
+}
+
+.impact-header-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:.45rem;
+    width:fit-content;
+    padding:.45rem .9rem;
+    border-radius:999px;
+    background:#d1fae5;
+    color:#065f46;
+    font-size:.75rem;
+    font-weight:800;
+}
+
+.impact-header-badge-icon{
+    width:.9rem;
+    height:.9rem;
+}
+
+.impact-title{
+    font-size:2.25rem;
+    font-weight:900;
+    line-height:1.1;
+    letter-spacing:-0.03em;
+    color:#0f172a;
+}
+
+.impact-description{
+    max-width:42rem;
+    font-size:.9rem;
+    line-height:1.7;
+    color:#64748b;
+}
+
+/* ==========================================================
+   Statistics Grid
+========================================================== */
+
+.impact-stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:1.25rem;
+}
+
+.impact-stat-card{
+    display:flex;
+    align-items:center;
+    gap:.9rem;
+}
+
+.impact-stat-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:2.75rem;
+    height:2.75rem;
+    border-radius:.85rem;
+    flex-shrink:0;
+}
+
+.impact-stat-icon-meals{
+    background:#d1fae5;
+    color:#047857;
+}
+
+.impact-stat-icon-food{
+    background:#ccfbf1;
+    color:#0f766e;
+}
+
+.impact-stat-icon-co2{
+    background:#e0f2fe;
+    color:#0369a1;
+}
+
+.impact-stat-icon-people{
+    background:#fef3c7;
+    color:#b45309;
+}
+
+.impact-stat-svg{
+    width:1.3rem;
+    height:1.3rem;
+}
+
+.impact-stat-label{
+    display:block;
+    margin-bottom:.2rem;
+    font-size:.72rem;
+    font-weight:700;
+    color:#64748b;
+}
+
+.impact-stat-value{
+    display:block;
+    font-size:1.6rem;
+    font-weight:900;
+    color:#0f172a;
+}
+
+/* ==========================================================
+   Main Content Grid
+========================================================== */
+
+.impact-content-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:2rem;
+    align-items:start;
+}
+
+.impact-chart-column,
+.impact-category-column{
+    min-width:0;
+}
+
+/* ==========================================================
+   Chart Card
+========================================================== */
+
+.impact-chart-title{
+    display:flex;
+    align-items:center;
+    gap:.55rem;
+    font-size:1rem;
+}
+
+.impact-chart-icon{
+    width:1rem;
+    height:1rem;
+    color:#059669;
+}
+
+.impact-chart-content{
+    padding-top:1rem;
+}
+
+.impact-bars{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+
+.impact-bar-row{
+    display:flex;
+    align-items:center;
+    gap:.85rem;
+}
+
+.impact-bar-day{
+    width:2rem;
+    flex-shrink:0;
+    font-size:.75rem;
+    font-weight:700;
+    color:#64748b;
+}
+
+.impact-bar-track{
+    flex:1;
+    height:.8rem;
+    overflow:hidden;
+    border-radius:999px;
+    background:#e2e8f0;
+}
+
+.impact-bar-fill{
+    height:100%;
+    border-radius:999px;
+    background:linear-gradient(
+        90deg,
+        #10b981,
+        #14b8a6
+    );
+}
+
+.impact-bar-value{
+    width:5rem;
+    text-align:right;
+    font-size:.75rem;
+    font-weight:700;
+    color:#0f172a;
+}
+/* ==========================================================
+   Category Distribution
+========================================================== */
+
+.impact-category-title{
+    font-size:1rem;
+    font-weight:800;
+    color:#0f172a;
+}
+
+.impact-category-content{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    padding-top:.5rem;
+}
+
+.impact-category-item{
+    padding-bottom:.9rem;
+    border-bottom:1px solid #e2e8f0;
+    transition:all .25s ease;
+}
+
+.impact-category-item:last-child{
+    border-bottom:none;
+    padding-bottom:0;
+}
+
+.impact-category-item:hover{
+    transform:translateX(4px);
+}
+
+.impact-category-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:.35rem;
+}
+
+.impact-category-name{
+    font-size:.78rem;
+    font-weight:700;
+    color:#0f172a;
+}
+
+.impact-category-percent{
+    font-size:.78rem;
+    font-weight:800;
+    color:#059669;
+}
+
+.impact-category-details{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    font-size:.72rem;
+    color:#94a3b8;
+}
+
+/* ==========================================================
+   Card Hover Effects
+========================================================== */
+
+.impact-stats-grid .card,
+.impact-chart-column .card,
+.impact-category-column .card{
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.impact-stats-grid .card:hover,
+.impact-chart-column .card:hover,
+.impact-category-column .card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 14px 32px rgba(15,23,42,.08);
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width:1200px){
+
+    .impact-stats-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .impact-content-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .impact-title{
+        font-size:1.9rem;
+    }
+
+    .impact-bar-row{
+        gap:.6rem;
+    }
+
+    .impact-bar-value{
+        width:4.5rem;
+        font-size:.72rem;
+    }
+
+}
+
+@media (max-width:640px){
+
+    .impact-stats-grid{
+        grid-template-columns:1fr;
+    }
+
+    .impact-header{
+        gap:.75rem;
+    }
+
+    .impact-title{
+        font-size:1.65rem;
+    }
+
+    .impact-description{
+        font-size:.85rem;
+    }
+
+    .impact-bar-row{
+        flex-wrap:wrap;
+    }
+
+    .impact-bar-day{
+        width:2.2rem;
+    }
+
+    .impact-bar-track{
+        min-width:100%;
+        order:2;
+    }
+
+    .impact-bar-value{
+        width:auto;
+        order:3;
+        text-align:left;
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .impact-category-item,
+    .impact-stats-grid .card,
+    .impact-chart-column .card,
+    .impact-category-column .card,
+    .impact-bar-fill{
+        transition:none;
+        animation:none;
+    }
+
+}

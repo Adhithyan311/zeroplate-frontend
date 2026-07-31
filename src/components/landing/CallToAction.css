@@ -1,0 +1,80 @@
+/* ======================================
+          Call To Action Section
+====================================== */
+
+.cta{
+    padding:120px 0;
+    background:linear-gradient(135deg,#15803D 0%,#16A34A 100%);
+    color:#ffffff;
+}
+
+.cta-container{
+    max-width:900px;
+    margin:auto;
+    padding:0 40px;
+    text-align:center;
+}
+
+/* ======================================
+               Content
+====================================== */
+
+.cta-title{
+    font-size:52px;
+    font-weight:800;
+    line-height:1.2;
+}
+
+.cta-description{
+    margin-top:24px;
+    font-size:20px;
+    line-height:1.8;
+    color:rgba(255,255,255,.9);
+}
+
+/* ======================================
+               Button
+====================================== */
+
+.cta-button{
+    margin-top:40px;
+}
+
+/*
+   These styles apply only to the reusable
+   Button component when used inside CTA.
+*/
+.cta-btn{
+    background:#ffffff !important;
+    color:#15803D !important;
+    border:2px solid transparent;
+}
+
+.cta-btn:hover{
+    background:#F3F4F6 !important;
+    transform:translateY(-2px);
+}
+
+/* ======================================
+             Responsive
+====================================== */
+
+@media (max-width:768px){
+
+    .cta{
+        padding:80px 0;
+    }
+
+    .cta-container{
+        padding:0 24px;
+    }
+
+    .cta-title{
+        font-size:38px;
+    }
+
+    .cta-description{
+        font-size:18px;
+    }
+
+}

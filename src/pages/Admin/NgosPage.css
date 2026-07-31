@@ -1,0 +1,405 @@
+/* ==========================================================
+   NGOs Page
+========================================================== */
+
+.ngos-page{
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+    padding:.5rem 0;
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.ngos-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.ngos-title{
+    font-size:1.9rem;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    color:#0f172a;
+}
+
+.ngos-description{
+    margin-top:.35rem;
+
+    font-size:.875rem;
+    font-weight:500;
+
+    color:#64748b;
+}
+
+.ngos-badge{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    align-self:flex-start;
+
+    padding:.4rem .9rem;
+
+    border:1px solid #a7f3d0;
+    border-radius:999px;
+
+    background:#ecfdf5;
+    color:#065f46;
+
+    font-size:.75rem;
+    font-weight:700;
+
+    white-space:nowrap;
+}
+
+/* ==========================================================
+   Search Card
+========================================================== */
+
+.ngos-search-card{
+    padding:1rem;
+
+    border:1px solid #e2e8f0;
+    border-radius:1rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 6px rgba(15,23,42,.05);
+}
+
+.ngos-search{
+    position:relative;
+
+    width:100%;
+    max-width:24rem;
+}
+
+.ngos-search-icon{
+    position:absolute;
+    top:50%;
+    left:.85rem;
+
+    width:1rem;
+    height:1rem;
+
+    color:#94a3b8;
+
+    transform:translateY(-50%);
+}
+
+.ngos-search-input{
+    width:100%;
+
+    padding:.65rem 1rem .65rem 2.4rem;
+
+    border:1px solid #e2e8f0;
+    border-radius:.75rem;
+
+    background:#f8fafc;
+
+    font-size:.75rem;
+    font-weight:500;
+
+    color:#1e293b;
+
+    outline:none;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+.ngos-search-input:focus{
+    border-color:#10b981;
+    box-shadow:0 0 0 3px rgba(16,185,129,.12);
+}
+
+/* ==========================================================
+   NGO Grid
+========================================================== */
+
+.ngos-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:1.25rem;
+}
+
+/* ==========================================================
+   NGO Card
+========================================================== */
+
+.ngos-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:1.25rem;
+
+    border:1px solid rgba(226,232,240,.8);
+    border-radius:1rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 6px rgba(15,23,42,.05);
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+.ngos-card:hover{
+    box-shadow:0 10px 24px rgba(15,23,42,.10);
+}
+/* ==========================================================
+   Card Content
+========================================================== */
+
+.ngos-card-content{
+    display:flex;
+    flex-direction:column;
+    gap:.9rem;
+}
+
+.ngos-card-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:.75rem;
+}
+
+.ngos-status{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:.2rem .7rem;
+
+    border:1px solid;
+    border-radius:999px;
+
+    font-size:.625rem;
+    font-weight:700;
+}
+
+.ngos-status-verified{
+    background:#d1fae5;
+    border-color:#a7f3d0;
+    color:#065f46;
+}
+
+.ngos-status-pending{
+    background:#fef3c7;
+    border-color:#fde68a;
+    color:#92400e;
+}
+
+.ngos-reg-code{
+    font-size:.75rem;
+    font-weight:700;
+    color:#64748b;
+}
+
+/* ==========================================================
+   NGO Details
+========================================================== */
+
+.ngos-name{
+    display:flex;
+    align-items:center;
+    gap:.55rem;
+
+    font-size:1.1rem;
+    font-weight:800;
+    color:#0f172a;
+}
+
+.ngos-name-icon{
+    width:1.25rem;
+    height:1.25rem;
+    color:#059669;
+    flex-shrink:0;
+}
+
+.ngos-contact{
+    margin-top:.35rem;
+
+    font-size:.75rem;
+    font-weight:500;
+
+    color:#64748b;
+}
+
+.ngos-contact-person{
+    color:#1e293b;
+    font-weight:600;
+}
+
+/* ==========================================================
+   Information Box
+========================================================== */
+
+.ngos-info{
+    padding:.9rem;
+
+    border:1px solid #f1f5f9;
+    border-radius:.85rem;
+
+    background:#f8fafc;
+}
+
+.ngos-info-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:.75rem;
+
+    font-size:.75rem;
+    font-weight:600;
+
+    color:#475569;
+}
+
+.ngos-capacity{
+    font-weight:700;
+    color:#047857;
+}
+
+/* ==========================================================
+   Documents
+========================================================== */
+
+.ngos-documents{
+    display:flex;
+    flex-wrap:wrap;
+    gap:.45rem;
+
+    margin-top:.75rem;
+    padding-top:.6rem;
+
+    border-top:1px solid rgba(226,232,240,.7);
+}
+
+.ngos-document{
+    display:inline-flex;
+    align-items:center;
+
+    padding:.2rem .55rem;
+
+    border:1px solid #e2e8f0;
+    border-radius:.45rem;
+
+    background:#ffffff;
+
+    font-size:.625rem;
+    font-weight:700;
+
+    color:#475569;
+}
+
+/* ==========================================================
+   Footer
+========================================================== */
+
+.ngos-card-footer{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+
+    margin-top:1rem;
+    padding-top:1rem;
+
+    border-top:1px solid #f1f5f9;
+}
+
+.ngos-approve-button{
+    font-size:.75rem;
+    font-weight:700;
+}
+
+.ngos-verified{
+    display:inline-flex;
+    align-items:center;
+    gap:.35rem;
+
+    font-size:.75rem;
+    font-weight:700;
+
+    color:#047857;
+}
+
+.ngos-verified-icon{
+    width:1rem;
+    height:1rem;
+    color:#059669;
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (min-width:768px){
+
+    .ngos-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+}
+
+@media (max-width:768px){
+
+    .ngos-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .ngos-title{
+        font-size:1.6rem;
+    }
+
+}
+
+@media (max-width:640px){
+
+    .ngos-search{
+        max-width:100%;
+    }
+
+    .ngos-card-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .ngos-info-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .ngos-card-footer{
+        justify-content:stretch;
+    }
+
+    .ngos-approve-button{
+        width:100%;
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .ngos-card,
+    .ngos-search-input,
+    .ngos-approve-button{
+        transition:none;
+    }
+
+}

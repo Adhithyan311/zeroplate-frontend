@@ -1,0 +1,75 @@
+/* ==========================================================
+   Volunteer Dashboard
+========================================================== */
+
+.volunteer-dashboard{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+    padding:.5rem 0;
+}
+
+/* ==========================================================
+   Sections
+========================================================== */
+
+.volunteer-dashboard-section{
+    display:flex;
+    flex-direction:column;
+    gap:.75rem;
+    padding:7px;
+}
+
+/* ==========================================================
+   Section Header
+========================================================== */
+
+.volunteer-dashboard-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 .25rem;
+}
+
+.volunteer-dashboard-heading{
+    font-size:.69rem;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    color:#94a3b8;
+}
+
+/* ==========================================================
+   Grid
+========================================================== */
+
+.volunteer-dashboard-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:1.5rem;
+    align-items:stretch;
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width:1024px){
+
+    .volunteer-dashboard-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media (max-width:640px){
+
+    .volunteer-dashboard{
+        gap:1.5rem;
+    }
+
+    .volunteer-dashboard-heading{
+        font-size:.65rem;
+    }
+
+}

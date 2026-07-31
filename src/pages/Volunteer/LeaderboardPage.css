@@ -1,0 +1,905 @@
+/* ==========================================================
+   Leaderboard Page
+========================================================== */
+
+.leaderboard-page{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.75rem;
+
+    padding:.5rem 0;
+
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.leaderboard-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1.5rem;
+
+    flex-wrap:wrap;
+
+}
+
+.leaderboard-header-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.leaderboard-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.75rem;
+
+    font-size:2rem;
+
+    font-weight:900;
+
+    line-height:1.15;
+
+    letter-spacing:-.03em;
+
+    color:#0f172a;
+
+}
+
+.leaderboard-title-icon{
+
+    width:2rem;
+
+    height:2rem;
+
+    color:#f59e0b;
+
+    flex-shrink:0;
+
+}
+
+.leaderboard-description{
+
+    margin-top:.35rem;
+
+    font-size:.92rem;
+
+    line-height:1.6;
+
+    font-weight:500;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+   Timeframe Selector
+========================================================== */
+
+.leaderboard-timeframe-selector{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.3rem;
+
+    padding:.3rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:.9rem;
+
+    background:#f8fafc;
+
+}
+
+.leaderboard-timeframe-button{
+
+    padding:.55rem 1rem;
+
+    border:none;
+
+    border-radius:.65rem;
+
+    background:transparent;
+
+    color:#64748b;
+
+    font-size:.78rem;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+
+}
+
+.leaderboard-timeframe-button:hover{
+
+    color:#0f172a;
+
+}
+
+.leaderboard-timeframe-active{
+
+    background:#ffffff;
+
+    color:#065f46;
+
+    box-shadow:0 2px 8px rgba(15,23,42,.08);
+
+    border:1px solid #e2e8f0;
+
+}
+
+/* ==========================================================
+   Current User Banner
+========================================================== */
+
+.leaderboard-user-banner{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:1.6rem;
+
+    border:1px solid rgba(16,185,129,.25);
+
+    border-radius:1.5rem;
+
+    background:linear-gradient(
+        135deg,
+        #047857,
+        #059669,
+        #115e59
+    );
+
+    color:#ffffff;
+
+    box-shadow:0 12px 30px rgba(5,150,105,.18);
+
+}
+
+.leaderboard-user-banner-content{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:2rem;
+
+    flex-wrap:wrap;
+
+}
+
+.leaderboard-user-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+}
+
+.leaderboard-rank-medallion{
+
+    width:3.5rem;
+
+    height:3.5rem;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:1rem;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:#fcd34d;
+
+    font-size:1.5rem;
+
+    font-weight:900;
+
+}
+
+.leaderboard-user-label{
+
+    display:block;
+
+    font-size:.72rem;
+
+    font-weight:800;
+
+    text-transform:uppercase;
+
+    letter-spacing:.08em;
+
+    color:#bbf7d0;
+
+}
+
+.leaderboard-user-name{
+
+    margin-top:.2rem;
+
+    font-size:1.8rem;
+
+    font-weight:900;
+
+    color:#ffffff;
+
+}
+
+.leaderboard-user-level{
+
+    margin-top:.25rem;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+    color:#d1fae5;
+
+}
+
+.leaderboard-user-stats{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1.5rem;
+
+}
+
+.leaderboard-stat{
+
+    text-align:right;
+
+}
+
+.leaderboard-stat-label{
+
+    display:block;
+
+    margin-bottom:.25rem;
+
+    font-size:.65rem;
+
+    font-weight:800;
+
+    text-transform:uppercase;
+
+    letter-spacing:.08em;
+
+    color:#bbf7d0;
+
+}
+
+.leaderboard-stat-value{
+
+    font-size:1.8rem;
+
+    font-weight:900;
+
+    color:#ffffff;
+
+}
+
+.leaderboard-points{
+
+    color:#fcd34d;
+
+}
+
+.leaderboard-divider{
+
+    width:1px;
+
+    height:2.2rem;
+
+    background:rgba(255,255,255,.18);
+
+}
+
+/* ==========================================================
+   Main Grid
+========================================================== */
+
+.leaderboard-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:1.5rem;
+
+    align-items:start;
+
+}
+
+.leaderboard-main-section{
+
+    min-width:0;
+
+}
+
+.leaderboard-sidebar{
+
+    min-width:0;
+
+}
+
+/* ==========================================================
+   Leaderboard Card
+========================================================== */
+
+.leaderboard-card{
+
+    overflow:hidden;
+
+    padding:0;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:1.25rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 10px rgba(15,23,42,.04);
+
+}
+
+.leaderboard-card-header{
+
+    padding:1rem;
+
+    border-bottom:1px solid #f1f5f9;
+
+}
+
+.leaderboard-card-title{
+
+    font-size:1rem;
+
+    font-weight:900;
+
+    color:#0f172a;
+
+}
+
+/* ==========================================================
+   Table
+========================================================== */
+
+.leaderboard-table{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.leaderboard-row{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1.5rem;
+
+    padding:1rem;
+
+    border-bottom:1px solid #f1f5f9;
+
+    transition:background .25s ease;
+
+}
+
+.leaderboard-row:last-child{
+
+    border-bottom:none;
+
+}
+
+.leaderboard-row:hover{
+
+    background:#f8fafc;
+
+}
+
+.leaderboard-row-current-user{
+
+    background:#ecfdf5;
+
+    border-left:4px solid #10b981;
+
+}
+
+/* ==========================================================
+   Volunteer Info
+========================================================== */
+
+.leaderboard-volunteer-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.9rem;
+
+}
+
+.leaderboard-avatar{
+
+    width:2rem;
+
+    text-align:center;
+
+    font-size:1.1rem;
+
+    font-weight:900;
+
+}
+
+.leaderboard-volunteer-name{
+
+    font-size:.92rem;
+
+    font-weight:900;
+
+    color:#0f172a;
+
+}
+
+.leaderboard-volunteer-badge{
+
+    display:block;
+
+    margin-top:.2rem;
+
+    font-size:.72rem;
+
+    font-weight:600;
+
+    color:#64748b;
+
+}
+/* ==========================================================
+   Volunteer Statistics
+========================================================== */
+
+.leaderboard-volunteer-stats{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1.5rem;
+
+    text-align:right;
+
+}
+
+.leaderboard-stat-block{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-end;
+
+}
+
+.leaderboard-stat-heading{
+
+    margin-bottom:.2rem;
+
+    font-size:.65rem;
+
+    font-weight:800;
+
+    text-transform:uppercase;
+
+    letter-spacing:.08em;
+
+    color:#94a3b8;
+
+}
+
+.leaderboard-stat-number{
+
+    font-size:.9rem;
+
+    font-weight:800;
+
+    color:#334155;
+
+}
+
+.leaderboard-stat-points{
+
+    font-size:.95rem;
+
+    font-weight:900;
+
+    color:#059669;
+
+}
+
+/* ==========================================================
+   Achievement Card
+========================================================== */
+
+.achievement-card{
+
+    padding:1.25rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:1.25rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 10px rgba(15,23,42,.04);
+
+}
+
+.achievement-card-header{
+
+    margin-bottom:1rem;
+
+}
+
+.achievement-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.55rem;
+
+    font-size:.95rem;
+
+    font-weight:900;
+
+    color:#0f172a;
+
+}
+
+.achievement-title-icon{
+
+    width:1rem;
+
+    height:1rem;
+
+    color:#f59e0b;
+
+}
+
+.achievement-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.85rem;
+
+}
+
+/* ==========================================================
+   Achievement Item
+========================================================== */
+
+.achievement-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:.85rem;
+
+    padding:.9rem;
+
+    border-radius:1rem;
+
+    transition:all .25s ease;
+
+}
+
+.achievement-unlocked{
+
+    border:1px solid #e2e8f0;
+
+    background:#ffffff;
+
+}
+
+.achievement-unlocked:hover{
+
+    border-color:#6ee7b7;
+
+    box-shadow:0 8px 20px rgba(16,185,129,.08);
+
+    transform:translateY(-2px);
+
+}
+
+.achievement-locked{
+
+    border:1px solid #e2e8f0;
+
+    background:#f8fafc;
+
+    opacity:.65;
+
+}
+
+.achievement-icon-wrapper{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:.65rem;
+
+    border-radius:.9rem;
+
+    flex-shrink:0;
+
+}
+
+.achievement-icon{
+
+    width:1rem;
+
+    height:1rem;
+
+}
+
+.achievement-content{
+
+    flex:1;
+
+}
+
+.achievement-heading{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.35rem;
+
+}
+
+.achievement-name{
+
+    font-size:.82rem;
+
+    font-weight:900;
+
+    color:#0f172a;
+
+}
+
+.achievement-description{
+
+    margin-top:.3rem;
+
+    font-size:.72rem;
+
+    line-height:1.55;
+
+    color:#64748b;
+
+}
+
+.achievement-status-unlocked{
+
+    width:.9rem;
+
+    height:.9rem;
+
+    color:#059669;
+
+}
+
+.achievement-status-locked{
+
+    width:.85rem;
+
+    height:.85rem;
+
+    color:#94a3b8;
+
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width:1024px){
+
+    .leaderboard-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .leaderboard-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .leaderboard-user-banner-content{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .leaderboard-user-stats{
+
+        width:100%;
+
+        justify-content:space-between;
+
+    }
+
+    .leaderboard-row{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .leaderboard-volunteer-stats{
+
+        width:100%;
+
+        justify-content:space-between;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .leaderboard-title{
+
+        font-size:1.6rem;
+
+    }
+
+    .leaderboard-title-icon{
+
+        width:1.6rem;
+
+        height:1.6rem;
+
+    }
+
+    .leaderboard-timeframe-selector{
+
+        width:100%;
+
+        overflow-x:auto;
+
+    }
+
+    .leaderboard-timeframe-button{
+
+        white-space:nowrap;
+
+        flex:1;
+
+    }
+
+    .leaderboard-user-info{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .leaderboard-user-stats{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:1rem;
+
+    }
+
+    .leaderboard-divider{
+
+        display:none;
+
+    }
+
+    .leaderboard-volunteer-stats{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:.75rem;
+
+    }
+
+    .leaderboard-stat-block{
+
+        align-items:flex-start;
+
+        text-align:left;
+
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .leaderboard-timeframe-button,
+
+    .leaderboard-row,
+
+    .achievement-item{
+
+        transition:none;
+
+    }
+
+    .achievement-item:hover{
+
+        transform:none;
+
+    }
+
+}

@@ -1,0 +1,114 @@
+/* ==========================================
+   Premium SaaS Table
+========================================== */
+
+.zp-table-container {
+  width: 100%;
+  overflow-x: auto;
+
+  border: 1px solid #E2E8F0;
+  border-radius: 1.5rem;
+
+  background: #FFFFFF;
+
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.04),
+    0 8px 24px rgba(15, 23, 42, 0.05);
+
+  transition:
+    border-color .2s ease,
+    box-shadow .2s ease;
+}
+
+.zp-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.zp-table th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+
+  padding: 1rem 1.25rem;
+
+  background: #F8FAFC;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: .05em;
+
+  color: #64748B;
+
+  border-bottom: 1px solid #E2E8F0;
+
+  white-space: nowrap;
+}
+
+.zp-table th:first-child {
+  border-top-left-radius: 1.5rem;
+}
+
+.zp-table th:last-child {
+  border-top-right-radius: 1.5rem;
+}
+
+/* ==========================================
+   Body
+========================================== */
+
+.zp-table td {
+  padding: 1rem 1.25rem;
+
+  font-size: .875rem;
+  color: #334155;
+
+  vertical-align: middle;
+
+  border-bottom: 1px solid #F1F5F9;
+
+  transition:
+    background-color .18s ease,
+    color .18s ease;
+}
+
+.zp-table tr:last-child td {
+  border-bottom: none;
+}
+
+.zp-table tbody tr {
+  transition: background-color .18s ease;
+}
+
+.zp-table tbody tr:hover td {
+  background: #F8FAFC;
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+.zp-table-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.zp-table-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.zp-table-container::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 999px;
+}
+
+.zp-table-container::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

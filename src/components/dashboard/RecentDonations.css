@@ -1,0 +1,175 @@
+/* ==========================================================
+   Card
+========================================================== */
+
+.recent-donations-card{
+    height:100%;
+    border:1px solid #e2e8f0;
+    box-shadow:0 1px 3px rgba(15,23,42,.08);
+}
+
+.recent-donations-header{
+    margin-bottom:1.25rem;
+}
+
+.recent-donations-title{
+    color:#0f172a;
+}
+
+/* ==========================================================
+   View All
+========================================================== */
+
+.recent-donations-view-all{
+    display:inline-flex;
+    align-items:center;
+    gap:.4rem;
+    padding:.4rem .75rem;
+    border-radius:999px;
+    color:#059669;
+    font-size:.75rem;
+    font-weight:600;
+    text-decoration:none;
+    transition:all .3s ease;
+}
+
+.recent-donations-view-all:hover{
+    gap:.55rem;
+    background:#ecfdf5;
+}
+
+.recent-donations-arrow{
+    width:.9rem;
+    height:.9rem;
+}
+
+/* ==========================================================
+   List
+========================================================== */
+
+.recent-donations-content{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    padding-top:0;
+}
+
+.recent-donation-item{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:1rem;
+    border:1px solid #e2e8f0;
+    border-radius:1.5rem;
+    background:#ffffff;
+    transition:
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.recent-donation-item:hover{
+    border-color:#bbf7d0;
+    box-shadow:0 12px 24px rgba(15,23,42,.08);
+}
+
+.recent-donation-left{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+    min-width:0;
+}
+
+.recent-donation-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:3.5rem;
+    height:3.5rem;
+    border-radius:1rem;
+    flex-shrink:0;
+    box-shadow:0 1px 3px rgba(15,23,42,.08);
+}
+
+.recent-donation-icon-svg{
+    width:1.5rem;
+    height:1.5rem;
+}
+
+.donation-icon-amber{
+    background:#fef3c7;
+    color:#b45309;
+}
+
+.donation-icon-emerald{
+    background:#d1fae5;
+    color:#047857;
+}
+
+.donation-icon-orange{
+    background:#fed7aa;
+    color:#c2410c;
+}
+
+.donation-icon-sky{
+    background:#e0f2fe;
+    color:#0369a1;
+}
+
+.recent-donation-details{
+    min-width:0;
+}
+
+.recent-donation-name{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    font-size:1rem;
+    font-weight:700;
+    color:#0f172a;
+}
+
+.recent-donation-meta{
+    margin-top:.25rem;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    font-size:.875rem;
+    color:#64748b;
+}
+
+.recent-donation-date{
+    display:flex;
+    align-items:center;
+    gap:.5rem;
+    margin-top:.5rem;
+    font-size:.75rem;
+    color:#94a3b8;
+}
+
+.recent-donation-date-icon{
+    width:.9rem;
+    height:.9rem;
+}
+
+.recent-donation-status{
+    margin-left:1rem;
+    flex-shrink:0;
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width:640px){
+
+    .recent-donation-item{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:1rem;
+    }
+
+    .recent-donation-status{
+        margin-left:0;
+    }
+
+}

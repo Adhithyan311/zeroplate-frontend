@@ -1,0 +1,115 @@
+/* ===== Landing Page Navbar Reconstructed (Reference Match) ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  
+  transition: all 0.3s ease;
+}
+
+/* ===== 3-Section Layout Container (Height 90px) ===== */
+.navbar-container {
+  max-width: 1440px;
+  height: 50px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  top:5px;
+}
+
+/* LEFT: ZeroPlate Logo Only */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* CENTER: Navigation Links (Visually Centered) */
+.navbar-center {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 2rem;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 3.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* LINKS: Single-line enforcement with white-space: nowrap */
+.nav-link {
+  position: relative;
+  font-family: var(--font-sans);
+  font-size: 1.0625rem; /* ~17px */
+  font-weight: 600;
+  color: #2D3748;
+  text-decoration: none;
+  white-space: nowrap; /* Enforce single line */
+  letter-spacing: -0.01em;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #0F9F6E;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 0;
+  height: 2.5px;
+  background-color: #0F9F6E;
+  border-radius: 9999px;
+  transition: all 0.25s ease;
+  transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* RIGHT: Primary CTA Green Pill Button */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.zp-nav-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 1.75rem;
+  background-color: #0F9F6E;
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  border-radius: 9999px; /* Pill shape */
+  border: none;
+  box-shadow: 0 4px 14px rgba(15, 159, 110, 0.25);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.zp-nav-cta-btn:hover {
+  background-color: #0B855B;
+  box-shadow: 0 6px 20px rgba(15, 159, 110, 0.35);
+  transform: translateY(-1px);
+}

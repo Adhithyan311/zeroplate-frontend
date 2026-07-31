@@ -1,0 +1,58 @@
+/* ==========================================================
+   Admin Dashboard
+========================================================== */
+
+.admin-dashboard{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+    padding:.5rem 0;
+}
+
+/* ==========================================================
+   Sections
+========================================================== */
+
+.admin-dashboard-section{
+    display:flex;
+    flex-direction:column;
+    gap:.75rem;
+}
+
+.admin-dashboard-section-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 .25rem;
+}
+
+.admin-dashboard-section-title{
+    font-size:.6875rem;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    color:#94a3b8;
+}
+
+/* ==========================================================
+   Two Column Layout
+========================================================== */
+
+.admin-dashboard-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:1.5rem;
+    align-items:stretch;
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (min-width:1024px){
+
+    .admin-dashboard-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+}

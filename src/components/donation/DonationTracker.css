@@ -1,0 +1,461 @@
+/* ==========================================================
+   Donation Tracker
+========================================================== */
+
+.donation-tracker{
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+}
+
+/* ==========================================================
+   Hero Card
+========================================================== */
+
+.donation-tracker-hero{
+    position:relative;
+    overflow:hidden;
+    border:1px solid rgba(167,243,208,.7);
+    background:linear-gradient(
+        135deg,
+        #ecfdf5 0%,
+        #ffffff 50%,
+        #f0fdfa 100%
+    );
+    box-shadow:0 1px 3px rgba(15,23,42,.08);
+}
+
+.donation-tracker-hero-bg{
+    position:absolute;
+    top:-5rem;
+    right:-5rem;
+    width:14rem;
+    height:14rem;
+    border-radius:9999px;
+    background:rgba(209,250,229,.4);
+    filter:blur(48px);
+    pointer-events:none;
+}
+
+.donation-tracker-hero-content{
+    position:relative;
+    z-index:2;
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+}
+
+/* ==========================================================
+   Donation Information
+========================================================== */
+
+.donation-tracker-info{
+    flex:1;
+}
+
+.donation-tracker-header{
+    display:flex;
+    align-items:center;
+    gap:.75rem;
+}
+
+.donation-tracker-id{
+    display:inline-flex;
+    align-items:center;
+    padding:.35rem .85rem;
+    border:1px solid #e2e8f0;
+    border-radius:9999px;
+    background:#ffffff;
+    color:#64748b;
+    font-size:.75rem;
+    font-weight:700;
+}
+
+.donation-tracker-title{
+    margin-top:1.25rem;
+    font-size:1.9rem;
+    font-weight:900;
+    color:#0f172a;
+}
+
+.donation-tracker-quantity{
+    margin-top:.5rem;
+    font-size:.9rem;
+    font-weight:500;
+    color:#64748b;
+}
+
+.donation-tracker-ngo{
+    display:flex;
+    align-items:center;
+    gap:.5rem;
+    margin-top:1.25rem;
+    font-size:.9rem;
+    font-weight:500;
+    color:#475569;
+}
+
+.donation-tracker-ngo-icon{
+    width:1rem;
+    height:1rem;
+    color:#059669;
+}
+
+.donation-tracker-ngo-name{
+    font-weight:700;
+    color:#0f172a;
+}
+
+/* ==========================================================
+   Volunteer Card
+========================================================== */
+
+.donation-tracker-volunteer{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+    padding:1.25rem;
+    border:1px solid #e2e8f0;
+    border-radius:1.5rem;
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(8px);
+    box-shadow:0 1px 3px rgba(15,23,42,.08);
+}
+
+.donation-tracker-avatar{
+    width:4rem;
+    height:4rem;
+    object-fit:cover;
+    border-radius:1rem;
+    border:2px solid #10b981;
+    flex-shrink:0;
+}
+
+.donation-tracker-eta{
+    display:block;
+    font-size:.75rem;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    color:#059669;
+}
+
+.donation-tracker-volunteer-name{
+    margin-top:.25rem;
+    font-size:1.1rem;
+    font-weight:700;
+    color:#0f172a;
+}
+
+.donation-tracker-role{
+    margin-top:.15rem;
+    font-size:.875rem;
+    color:#64748b;
+}
+
+.donation-tracker-call-button{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:2.75rem;
+    height:2.75rem;
+    margin-left:.5rem;
+    border-radius:1rem;
+    background:#ecfdf5;
+    color:#059669;
+    transition:
+        background .25s ease,
+        transform .25s ease;
+}
+
+.donation-tracker-call-button:hover{
+    background:#d1fae5;
+    transform:translateY(-2px);
+}
+
+.donation-tracker-call-icon{
+    width:1.25rem;
+    height:1.25rem;
+}
+
+/* ==========================================================
+   Timeline Card
+========================================================== */
+
+.donation-tracker-card{
+    border:1px solid #e2e8f0;
+    box-shadow:0 1px 3px rgba(15,23,42,.08);
+}
+
+.donation-tracker-card-title{
+    display:flex;
+    align-items:center;
+    gap:.75rem;
+}
+
+.donation-tracker-card-icon{
+    width:1.25rem;
+    height:1.25rem;
+    color:#059669;
+}
+
+.donation-tracker-card-content{
+    padding-top:2rem;
+}
+
+/* ==========================================================
+   Timeline Layout
+========================================================== */
+
+.donation-tracker-timeline{
+    position:relative;
+    margin-left:.75rem;
+}
+
+.donation-tracker-line{
+    position:absolute;
+    top:.5rem;
+    bottom:.5rem;
+    left:.85rem;
+    width:1px;
+    background:#e2e8f0;
+}
+
+.donation-tracker-items{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+}
+/* ==========================================================
+   Timeline Items
+========================================================== */
+
+.donation-tracker-item{
+    position:relative;
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:1.5rem;
+}
+
+.donation-tracker-dot{
+    position:absolute;
+    top:.25rem;
+    left:-.75rem;
+    z-index:2;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    width:1.75rem;
+    height:1.75rem;
+
+    border-radius:50%;
+
+    font-size:.75rem;
+    font-weight:700;
+}
+
+.donation-tracker-dot-completed{
+    background:#10b981;
+    color:#ffffff;
+    box-shadow:0 0 0 4px #d1fae5;
+}
+
+.donation-tracker-dot-active{
+    background:#f59e0b;
+    color:#ffffff;
+    box-shadow:0 0 0 4px #fef3c7;
+    animation:donationTrackerPulse 1.8s infinite;
+}
+
+.donation-tracker-dot-pending{
+    background:#ffffff;
+    color:#94a3b8;
+    border:1px solid #cbd5e1;
+}
+
+.donation-tracker-dot-icon{
+    width:1rem;
+    height:1rem;
+}
+
+.donation-tracker-item-content{
+    flex:1;
+    margin-left:2.5rem;
+}
+
+.donation-tracker-item-header{
+    display:flex;
+    flex-direction:column;
+    gap:.75rem;
+}
+
+/* ==========================================================
+   Timeline Text
+========================================================== */
+
+.donation-tracker-step-title{
+    font-size:1rem;
+    font-weight:700;
+}
+
+.donation-tracker-step-active{
+    color:#0f172a;
+}
+
+.donation-tracker-step-pending{
+    color:#94a3b8;
+}
+
+.donation-tracker-step-description{
+    margin-top:.25rem;
+    font-size:.875rem;
+    color:#64748b;
+}
+
+/* ==========================================================
+   Time Badge
+========================================================== */
+
+.donation-tracker-time{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    width:fit-content;
+
+    padding:.4rem .85rem;
+
+    border-radius:999px;
+
+    font-size:.75rem;
+    font-weight:600;
+}
+
+.donation-tracker-time-completed{
+    background:#d1fae5;
+    color:#047857;
+}
+
+.donation-tracker-time-active{
+    background:#fef3c7;
+    color:#b45309;
+}
+
+.donation-tracker-time-pending{
+    background:#f1f5f9;
+    color:#64748b;
+}
+
+/* ==========================================================
+   Hover Effects
+========================================================== */
+
+.donation-tracker-hero,
+.donation-tracker-card{
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.donation-tracker-hero:hover,
+.donation-tracker-card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 16px 34px rgba(15,23,42,.08);
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (min-width:1024px){
+
+    .donation-tracker-hero-content{
+        flex-direction:row;
+        align-items:center;
+        justify-content:space-between;
+    }
+
+    .donation-tracker-item-header{
+        flex-direction:row;
+        align-items:center;
+        justify-content:space-between;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .donation-tracker-title{
+        font-size:1.6rem;
+    }
+
+    .donation-tracker-volunteer{
+        flex-wrap:wrap;
+    }
+
+    .donation-tracker-call-button{
+        margin-left:0;
+    }
+
+}
+
+@media (max-width:640px){
+
+    .donation-tracker-item{
+        gap:1rem;
+    }
+
+    .donation-tracker-item-content{
+        margin-left:2.25rem;
+    }
+
+    .donation-tracker-item-header{
+        gap:.75rem;
+    }
+
+    .donation-tracker-time{
+        align-self:flex-start;
+    }
+
+}
+
+/* ==========================================================
+   Animation
+========================================================== */
+
+@keyframes donationTrackerPulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.12);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .donation-tracker-dot-active{
+        animation:none;
+    }
+
+    .donation-tracker-hero,
+    .donation-tracker-card,
+    .donation-tracker-call-button{
+        transition:none;
+    }
+
+}

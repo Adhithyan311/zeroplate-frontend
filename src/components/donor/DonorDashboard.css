@@ -1,0 +1,120 @@
+/* ==========================================
+   DONOR DASHBOARD PAGE
+========================================== */
+
+.dashboard-home {
+    min-height: 100vh;
+    padding: 32px;
+    background:
+        radial-gradient(circle at top right,
+            rgba(16, 185, 129, 0.06),
+            transparent 35%),
+        linear-gradient(180deg,
+            #f8fafc 0%,
+            #f1f5f9 100%);
+}
+
+/* ==========================================
+   MAIN GRID
+========================================== */
+
+.dashboard-row {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(320px, 1fr);
+    align-items: start;
+    gap: 28px;
+    margin-top: 28px;
+}
+
+/* ==========================================
+   LEFT COLUMN
+========================================== */
+
+.dashboard-left {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    min-width: 0;
+}
+
+/* ==========================================
+   RIGHT COLUMN
+========================================== */
+
+.dashboard-right {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    position: sticky;
+    top: 24px;
+}
+
+/* ==========================================
+   LARGE LAPTOP
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .dashboard-row {
+        grid-template-columns: 1.7fr 1fr;
+        gap: 24px;
+    }
+
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1100px) {
+
+    .dashboard-home {
+        padding: 24px;
+    }
+
+    .dashboard-row {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .dashboard-right {
+        position: static;
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .dashboard-home {
+        padding: 18px;
+    }
+
+    .dashboard-row,
+    .dashboard-left,
+    .dashboard-right {
+        gap: 18px;
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .dashboard-home {
+        padding: 14px;
+    }
+
+    .dashboard-row,
+    .dashboard-left,
+    .dashboard-right {
+        gap: 16px;
+    }
+
+}

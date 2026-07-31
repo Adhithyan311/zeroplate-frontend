@@ -1,0 +1,57 @@
+.auth-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f6f9fc;
+    padding:40px;
+}
+
+.auth-container{
+    width:1200px;
+    max-width:100%;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    background:white;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+}
+
+.auth-left{
+    padding:60px;
+}
+
+.auth-left h1{
+    font-size:42px;
+    font-weight:700;
+    color:#1f2937;
+}
+
+.auth-left p{
+    margin-top:10px;
+    color:#6b7280;
+    margin-bottom:35px;
+}
+
+.auth-right{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #e8fff5,
+        #f4fff9
+    );
+}
+
+.auth-right img{
+    width:85%;
+    max-width:500px;
+}

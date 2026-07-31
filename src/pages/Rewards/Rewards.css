@@ -1,0 +1,353 @@
+/* ===========================================================
+   Rewards Page
+=========================================================== */
+
+.rewards-page{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:2rem;
+
+    padding:.5rem 0;
+}
+
+/* ===========================================================
+   Hero & Progress
+=========================================================== */
+
+.hero-section{
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+.xp-section{
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+/* ===========================================================
+   Sections
+=========================================================== */
+
+.rewards-section{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.5rem;
+}
+
+.section-header{
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    flex-wrap:wrap;
+}
+
+.section-header-content{
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+/* ===========================================================
+   Section Tags
+=========================================================== */
+
+.section-tag{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    width:max-content;
+
+    padding:.42rem .9rem;
+
+    border-radius:999px;
+
+    border:1px solid;
+
+    font-size:.74rem;
+
+    font-weight:700;
+}
+
+.badges-tag{
+
+    background:#fffbeb;
+
+    border-color:#fde68a;
+
+    color:#b45309;
+}
+
+.marketplace-tag{
+
+    background:#ecfdf5;
+
+    border-color:#a7f3d0;
+
+    color:#047857;
+}
+
+/* ===========================================================
+   Typography
+=========================================================== */
+
+.section-title{
+
+    margin-top:.9rem;
+
+    font-size:2rem;
+
+    font-weight:800;
+
+    line-height:1.15;
+
+    letter-spacing:-.03em;
+
+    color:#0f172a;
+}
+
+.section-description{
+
+    margin-top:.45rem;
+
+    max-width:650px;
+
+    font-size:.9rem;
+
+    line-height:1.65;
+
+    color:#64748b;
+
+    font-weight:500;
+}
+
+/* ===========================================================
+   Divider
+=========================================================== */
+
+.section-divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:#e2e8f0;
+}
+
+/* ===========================================================
+   Grid Layouts
+=========================================================== */
+
+.badges-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,minmax(0,1fr));
+
+    gap:1.5rem;
+}
+
+.rewards-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,minmax(0,1fr));
+
+    gap:1.5rem;
+}
+
+/* ===========================================================
+   Card Animation
+=========================================================== */
+
+.badges-grid > *,
+
+.rewards-grid > *{
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.badges-grid > *:hover,
+
+.rewards-grid > *:hover{
+
+    transform:translateY(-4px);
+}
+/* ===========================================================
+   Responsive
+=========================================================== */
+
+@media (max-width:1024px){
+
+    .rewards-page{
+
+        gap:1.75rem;
+    }
+
+    .badges-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+    .rewards-grid{
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+}
+
+@media (max-width:768px){
+
+    .rewards-page{
+
+        gap:1.5rem;
+    }
+
+    .rewards-section{
+
+        gap:1.25rem;
+    }
+
+    .section-header{
+
+        align-items:flex-start;
+    }
+
+    .section-title{
+
+        font-size:1.7rem;
+    }
+
+    .section-description{
+
+        font-size:.85rem;
+    }
+
+    .section-tag{
+
+        font-size:.7rem;
+
+        padding:.38rem .8rem;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .badges-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .rewards-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .section-title{
+
+        font-size:1.45rem;
+    }
+
+    .section-description{
+
+        font-size:.8rem;
+    }
+
+    .section-tag{
+
+        font-size:.68rem;
+
+        padding:.35rem .75rem;
+    }
+
+}
+
+/* ===========================================================
+   Grid Consistency
+=========================================================== */
+
+.badges-grid > *,
+
+.rewards-grid > *{
+
+    width:100%;
+}
+
+/* ===========================================================
+   Smooth Section Appearance
+=========================================================== */
+
+.rewards-section{
+
+    animation:rewardsFade .45s ease;
+}
+
+@keyframes rewardsFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(12px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================================================
+   Accessibility
+=========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .rewards-section{
+
+        animation:none;
+    }
+
+    .badges-grid > *,
+
+    .rewards-grid > *{
+
+        transition:none;
+    }
+
+    .badges-grid > *:hover,
+
+    .rewards-grid > *:hover{
+
+        transform:none;
+    }
+
+}

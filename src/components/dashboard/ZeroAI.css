@@ -1,0 +1,242 @@
+/* ==========================================================
+   Wrapper
+========================================================== */
+
+.zero-ai-wrapper{
+    position:relative;
+}
+
+/* ==========================================================
+   Card
+========================================================== */
+
+.zero-ai-card{
+    position:relative;
+    overflow:hidden;
+    border:1px solid rgba(167,243,208,.7);
+    background:linear-gradient(
+        135deg,
+        #ecfdf5 0%,
+        #ffffff 50%,
+        #f0fdfa 100%
+    );
+    box-shadow:0 1px 3px rgba(15,23,42,.08);
+    transition:
+        box-shadow .3s ease,
+        transform .3s ease;
+}
+
+.zero-ai-card:hover{
+    box-shadow:0 18px 40px rgba(15,23,42,.12);
+}
+
+/* ==========================================================
+   Decorative Background
+========================================================== */
+
+.zero-ai-background{
+    position:absolute;
+    top:-4rem;
+    right:-4rem;
+    width:12rem;
+    height:12rem;
+    border-radius:9999px;
+    background:rgba(209,250,229,.4);
+    filter:blur(48px);
+    pointer-events:none;
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.zero-ai-header{
+    position:relative;
+    z-index:2;
+}
+
+.zero-ai-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:.5rem;
+    padding:.4rem .75rem;
+    border:1px solid #bbf7d0;
+    border-radius:9999px;
+    background:rgba(255,255,255,.8);
+    backdrop-filter:blur(8px);
+    color:#047857;
+    font-size:.75rem;
+    font-weight:600;
+}
+
+.zero-ai-badge-icon{
+    width:.9rem;
+    height:.9rem;
+    color:#059669;
+    animation:zeroAiPulse 2s infinite;
+}
+
+.zero-ai-title{
+    display:flex;
+    align-items:center;
+    gap:.75rem;
+    color:#0f172a;
+}
+
+.zero-ai-title-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:2.75rem;
+    height:2.75rem;
+    border-radius:1rem;
+    background:#059669;
+    color:#fff;
+    box-shadow:0 4px 10px rgba(5,150,105,.25);
+}
+
+.zero-ai-title-icon-svg{
+    width:1.25rem;
+    height:1.25rem;
+}
+
+.zero-ai-title-text{
+    display:block;
+    font-size:1.125rem;
+    font-weight:700;
+}
+
+.zero-ai-subtitle{
+    display:block;
+    margin-top:.15rem;
+    font-size:.875rem;
+    font-weight:500;
+    color:#64748b;
+}
+
+/* ==========================================================
+   Content
+========================================================== */
+
+.zero-ai-content{
+    position:relative;
+    z-index:2;
+    padding-top:1.5rem;
+}
+
+.zero-ai-layout{
+    display:flex;
+    flex-direction:column;
+    gap:2rem;
+}
+
+.zero-ai-left{
+    flex:1;
+}
+
+.zero-ai-message{
+    padding:1.25rem;
+    border:1px solid #e2e8f0;
+    border-radius:1.5rem;
+    background:rgba(255,255,255,.8);
+    backdrop-filter:blur(8px);
+}
+
+.zero-ai-message-row{
+    display:flex;
+    align-items:flex-start;
+    gap:.75rem;
+}
+
+.zero-ai-message-icon{
+    width:1.25rem;
+    height:1.25rem;
+    margin-top:.2rem;
+    flex-shrink:0;
+    color:#059669;
+}
+
+.zero-ai-message-text{
+    font-size:1rem;
+    line-height:2rem;
+    font-weight:500;
+    color:#334155;
+}
+
+.zero-ai-button-wrapper{
+    margin-top:1.5rem;
+}
+
+.zero-ai-button{
+    border-radius:1rem;
+    padding-left:1.5rem;
+    padding-right:1.5rem;
+}
+
+/* ==========================================================
+   Mascot
+========================================================== */
+
+.zero-ai-mascot-container{
+    display:flex;
+    justify-content:center;
+}
+
+.zero-ai-mascot{
+    width:9rem;
+    height:9rem;
+    object-fit:contain;
+    filter:drop-shadow(0 12px 24px rgba(15,23,42,.18));
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (min-width:1024px){
+
+    .zero-ai-layout{
+        flex-direction:row;
+        align-items:center;
+        justify-content:space-between;
+    }
+
+    .zero-ai-mascot-container{
+        justify-content:flex-end;
+    }
+
+    .zero-ai-mascot{
+        width:11rem;
+        height:11rem;
+    }
+
+}
+
+/* ==========================================================
+   Animations
+========================================================== */
+
+@keyframes zeroAiPulse{
+
+    0%,
+    100%{
+        opacity:1;
+    }
+
+    50%{
+        opacity:.45;
+    }
+
+}
+
+@media (prefers-reduced-motion:reduce){
+
+    .zero-ai-badge-icon{
+        animation:none;
+    }
+
+    .zero-ai-card{
+        transition:none;
+    }
+
+}

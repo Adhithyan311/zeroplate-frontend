@@ -1,0 +1,208 @@
+/* ==========================================
+   ZeroPlate Premium Stats Grid
+========================================== */
+
+.zp-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+@media (min-width: 640px) {
+  .zp-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .zp-stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* ==========================================
+   KPI Card
+========================================== */
+
+.zp-stat-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  height: 100%;
+  min-height: 170px;
+
+  padding: 1.5rem;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 1.5rem;
+
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+
+  overflow: hidden;
+
+  transition: all 0.3s ease;
+}
+
+.zp-stat-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 4px;
+
+  background: linear-gradient(
+    90deg,
+    #10b981,
+    #14b8a6
+  );
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition: transform 0.35s ease;
+}
+
+.zp-stat-card:hover {
+  transform: translateY(-6px);
+
+  border-color: #bbf7d0;
+
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.zp-stat-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* ==========================================
+   Top Section
+========================================== */
+
+.zp-stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.zp-stat-label {
+  margin: 0;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+
+  color: #94a3b8;
+}
+
+.zp-stat-value {
+  margin-top: 0.75rem;
+
+  font-size: 2rem;
+  font-weight: 800;
+
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+
+  color: #0f172a;
+}
+
+/* ==========================================
+   Icon
+========================================== */
+
+.zp-stat-icon-box {
+  width: 54px;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 1rem;
+
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+}
+
+.zp-stat-card:hover .zp-stat-icon-box {
+  transform: scale(1.08) rotate(6deg);
+}
+
+/* ==========================================
+   Bottom
+========================================== */
+
+.zp-stat-bottom {
+  margin-top: 1.5rem;
+
+  padding-top: 1rem;
+
+  border-top: 1px solid #f1f5f9;
+}
+
+.zp-stat-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+
+  padding: 0.45rem 0.85rem;
+
+  border-radius: 999px;
+
+  background: #ecfdf5;
+  border: 1px solid #d1fae5;
+
+  color: #059669;
+
+  font-size: 0.78rem;
+  font-weight: 700;
+
+  width: fit-content;
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media (max-width: 768px) {
+  .zp-stat-card {
+    min-height: 155px;
+    padding: 1.25rem;
+  }
+
+  .zp-stat-value {
+    font-size: 1.7rem;
+  }
+
+  .zp-stat-icon-box {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .zp-stat-card {
+    min-height: auto;
+  }
+
+  .zp-stat-value {
+    font-size: 1.5rem;
+  }
+
+  .zp-stat-trend {
+    font-size: 0.72rem;
+  }
+}

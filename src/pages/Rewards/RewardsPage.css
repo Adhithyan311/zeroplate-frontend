@@ -1,0 +1,670 @@
+/* ==========================================================
+   Rewards Page
+========================================================== */
+
+.rewards-page{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:2rem;
+
+    padding:.5rem 0;
+
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.page-header{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.45rem;
+
+}
+
+.page-header-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.page-title{
+
+    font-size:2rem;
+
+    font-weight:900;
+
+    letter-spacing:-.03em;
+
+    color:#0f172a;
+
+    line-height:1.15;
+
+}
+
+.page-description{
+
+    margin-top:.3rem;
+
+    font-size:.95rem;
+
+    line-height:1.6;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+   Metric Cards
+========================================================== */
+
+.metrics-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,minmax(0,1fr));
+
+    gap:1.5rem;
+
+}
+
+.metric-card{
+
+    border:none !important;
+
+    color:#fff;
+
+    overflow:hidden;
+
+}
+
+.metric-card-amber{
+
+    background:linear-gradient(135deg,#f59e0b,#ea580c);
+
+}
+
+.metric-card-emerald{
+
+    background:linear-gradient(135deg,#10b981,#0f766e);
+
+}
+
+.metric-card-blue{
+
+    background:linear-gradient(135deg,#0ea5e9,#2563eb);
+
+}
+
+.metric-content{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+}
+
+.metric-label{
+
+    display:block;
+
+    font-size:.72rem;
+
+    font-weight:800;
+
+    text-transform:uppercase;
+
+    letter-spacing:.08em;
+
+    opacity:.9;
+
+}
+
+.metric-value{
+
+    margin-top:.35rem;
+
+    font-size:2.25rem;
+
+    font-weight:900;
+
+    line-height:1.1;
+
+}
+
+.metric-level{
+
+    margin-top:.35rem;
+
+    font-size:1.45rem;
+
+    font-weight:900;
+
+    line-height:1.25;
+
+}
+
+.metric-caption{
+
+    display:block;
+
+    margin-top:.45rem;
+
+    font-size:.78rem;
+
+    opacity:.9;
+
+}
+
+.metric-icon{
+
+    width:3.5rem;
+
+    height:3.5rem;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:1rem;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(10px);
+
+    font-size:1.9rem;
+
+}
+
+/* ==========================================================
+   Rewards Section
+========================================================== */
+
+.rewards-card{
+
+    margin-top:.25rem;
+
+}
+
+.reward-tabs{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.6rem;
+
+    padding-bottom:1rem;
+
+    margin-bottom:1.5rem;
+
+    border-bottom:1px solid #e2e8f0;
+
+}
+
+.reward-tab{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:.65rem 1rem;
+
+    border-radius:.85rem;
+
+    background:#f1f5f9;
+
+    color:#475569;
+
+    font-size:.75rem;
+
+    font-weight:700;
+
+    text-transform:capitalize;
+
+    transition:all .25s ease;
+
+}
+
+.reward-tab:hover{
+
+    background:#e2e8f0;
+
+}
+
+.reward-tab-active{
+
+    background:#10b981;
+
+    color:#fff;
+
+}
+
+.reward-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,minmax(0,1fr));
+
+    gap:1.25rem;
+
+}
+
+.reward-item-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding:1.25rem;
+
+    border-radius:1rem;
+
+    border:1px solid #e2e8f0;
+
+    background:#f8fafc;
+
+    transition:all .25s ease;
+
+}
+
+.reward-item-card:hover{
+
+    box-shadow:0 12px 24px rgba(15,23,42,.08);
+
+}
+
+.reward-item-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+    gap:.6rem;
+
+}
+
+.reward-icon{
+
+    width:4rem;
+
+    height:4rem;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:1rem;
+
+    background:#fff;
+
+    box-shadow:0 2px 8px rgba(15,23,42,.08);
+
+    font-size:2rem;
+
+}
+
+.reward-title{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    color:#0f172a;
+
+}
+
+.reward-points{
+
+    margin-top:.2rem;
+
+}
+
+.redeem-button{
+
+    margin-top:auto;
+
+}
+/* ==========================================================
+   Leaderboard
+========================================================== */
+
+.leaderboard-card{
+
+    margin-top:.25rem;
+
+}
+
+.leaderboard-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.55rem;
+
+}
+
+.leaderboard-icon{
+
+    width:1.25rem;
+
+    height:1.25rem;
+
+    color:#f59e0b;
+
+}
+
+.leaderboard-caption{
+
+    font-size:.75rem;
+
+    font-weight:700;
+
+    color:#94a3b8;
+
+}
+
+.leaderboard-content{
+
+    padding-top:.5rem;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.75rem;
+
+}
+
+.leaderboard-item{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding:.95rem;
+
+    border-radius:1rem;
+
+    border:1px solid #e2e8f0;
+
+    background:#f8fafc;
+
+    transition:all .25s ease;
+
+}
+
+.leaderboard-item:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 22px rgba(15,23,42,.06);
+
+}
+
+.leaderboard-item-user{
+
+    border-color:#6ee7b7;
+
+    background:#ecfdf5;
+
+    font-weight:700;
+
+}
+
+.leaderboard-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.9rem;
+
+    min-width:0;
+
+}
+
+.leaderboard-rank{
+
+    width:1.8rem;
+
+    height:1.8rem;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:.75rem;
+
+    font-size:.72rem;
+
+    font-weight:900;
+
+    color:#fff;
+
+    flex-shrink:0;
+
+}
+
+.rank-gold{
+
+    background:#fbbf24;
+
+}
+
+.rank-silver{
+
+    background:#cbd5e1;
+
+    color:#334155;
+
+}
+
+.rank-bronze{
+
+    background:#b45309;
+
+}
+
+.leaderboard-avatar{
+
+    width:2.25rem;
+
+    height:2.25rem;
+
+    border-radius:999px;
+
+    object-fit:cover;
+
+    flex-shrink:0;
+
+}
+
+.leaderboard-name{
+
+    font-size:.9rem;
+
+    color:#0f172a;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+}
+
+.leaderboard-points{
+
+    font-size:.9rem;
+
+    font-weight:800;
+
+    color:#047857;
+
+    white-space:nowrap;
+
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width:1024px){
+
+    .metrics-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .reward-grid{
+
+        grid-template-columns:repeat(2,minmax(0,1fr));
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .rewards-page{
+
+        gap:1.5rem;
+
+    }
+
+    .page-title{
+
+        font-size:1.75rem;
+
+    }
+
+    .reward-tabs{
+
+        flex-wrap:wrap;
+
+    }
+
+    .metric-value{
+
+        font-size:2rem;
+
+    }
+
+    .metric-level{
+
+        font-size:1.3rem;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .reward-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .metric-content{
+
+        align-items:flex-start;
+
+    }
+
+    .metric-icon{
+
+        width:3rem;
+
+        height:3rem;
+
+        font-size:1.5rem;
+
+    }
+
+    .leaderboard-item{
+
+        padding:.8rem;
+
+    }
+
+    .leaderboard-left{
+
+        gap:.7rem;
+
+    }
+
+    .leaderboard-name{
+
+        font-size:.82rem;
+
+    }
+
+    .leaderboard-points{
+
+        font-size:.82rem;
+
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .reward-item-card,
+
+    .leaderboard-item,
+
+    .reward-tab{
+
+        transition:none;
+
+    }
+
+    .reward-item-card:hover,
+
+    .leaderboard-item:hover{
+
+        transform:none;
+
+        box-shadow:none;
+
+    }
+
+}

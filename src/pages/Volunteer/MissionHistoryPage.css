@@ -1,0 +1,952 @@
+/* ==========================================================
+   Mission History Page
+========================================================== */
+
+.mission-history-page{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.75rem;
+
+    padding:.5rem 0;
+
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.history-header{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.35rem;
+
+}
+
+.history-title{
+
+    font-size:2rem;
+
+    font-weight:900;
+
+    line-height:1.15;
+
+    letter-spacing:-.03em;
+
+    color:#0f172a;
+
+}
+
+.history-description{
+
+    font-size:.92rem;
+
+    line-height:1.6;
+
+    font-weight:500;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+   Statistics Grid
+========================================================== */
+
+.history-statistics-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:1.25rem;
+
+}
+
+/* ==========================================================
+   Search & Filter Card
+========================================================== */
+
+.history-filter-card{
+
+    padding:1rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:1rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 10px rgba(15,23,42,.04);
+
+}
+
+.history-filter-container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================================
+   Search
+========================================================== */
+
+.history-search-wrapper{
+
+    position:relative;
+
+    width:20rem;
+
+    max-width:100%;
+
+}
+
+.history-search-icon{
+
+    position:absolute;
+
+    left:.9rem;
+
+    top:50%;
+
+    width:1rem;
+
+    height:1rem;
+
+    color:#94a3b8;
+
+    transform:translateY(-50%);
+
+    pointer-events:none;
+
+}
+
+.history-search-input{
+
+    width:100%;
+
+    padding:.75rem 1rem .75rem 2.5rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:.85rem;
+
+    background:#f8fafc;
+
+    color:#334155;
+
+    font-size:.78rem;
+
+    font-weight:600;
+
+    transition:all .25s ease;
+
+}
+
+.history-search-input:focus{
+
+    outline:none;
+
+    border-color:#10b981;
+
+    background:#ffffff;
+
+}
+
+/* ==========================================================
+   Filters
+========================================================== */
+
+.history-filter-group{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.9rem;
+
+    flex-wrap:wrap;
+
+}
+
+.history-filter-label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.45rem;
+
+    color:#475569;
+
+    font-size:.78rem;
+
+    font-weight:700;
+
+}
+
+.history-filter-icon{
+
+    width:.9rem;
+
+    height:.9rem;
+
+    color:#94a3b8;
+
+}
+
+.history-filter-select{
+
+    padding:.72rem .9rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:.85rem;
+
+    background:#f8fafc;
+
+    color:#334155;
+
+    font-size:.78rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+
+}
+
+.history-filter-select:focus{
+
+    outline:none;
+
+    border-color:#10b981;
+
+    background:#ffffff;
+
+}
+
+/* ==========================================================
+   Table
+========================================================== */
+
+.history-table-card{
+
+    overflow:hidden;
+
+    padding:0;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:1.25rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 10px rgba(15,23,42,.04);
+
+}
+
+.history-table-wrapper{
+
+    overflow-x:auto;
+
+}
+
+.history-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    text-align:left;
+
+    font-size:.78rem;
+
+}
+
+.history-table-head{
+
+    background:#f8fafc;
+
+}
+
+.history-table-head th{
+
+    padding:.95rem 1rem;
+
+    border-bottom:1px solid #e2e8f0;
+
+    color:#94a3b8;
+
+    font-size:.68rem;
+
+    font-weight:800;
+
+    text-transform:uppercase;
+
+    letter-spacing:.08em;
+
+}
+
+.history-table-body{
+
+    color:#475569;
+
+}
+
+.history-table-row{
+
+    transition:background .25s ease;
+
+}
+
+.history-table-row:hover{
+
+    background:#f8fafc;
+
+}
+
+.history-table-row td{
+
+    padding:1rem;
+
+    border-bottom:1px solid #f1f5f9;
+
+    vertical-align:middle;
+
+}
+
+.history-mission{
+
+    font-weight:800;
+
+    color:#0f172a;
+
+}
+
+.history-ngo{
+
+    font-weight:700;
+
+    color:#334155;
+
+}
+
+.history-date{
+
+    color:#64748b;
+
+}
+
+.history-align-right{
+
+    text-align:right;
+
+}
+
+.history-meals{
+
+    font-weight:900;
+
+    color:#0f172a;
+
+}
+
+.history-points{
+
+    font-weight:900;
+
+    color:#b45309;
+
+}
+
+/* ==========================================================
+   Status Badge
+========================================================== */
+
+.history-status-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:.35rem .75rem;
+
+    border-radius:999px;
+
+    border:1px solid;
+
+    font-size:.68rem;
+
+    font-weight:800;
+
+}
+
+.history-status-completed{
+
+    background:#ecfdf5;
+
+    border-color:#bbf7d0;
+
+    color:#065f46;
+
+}
+
+.history-status-cancelled{
+
+    background:#fff1f2;
+
+    border-color:#fecdd3;
+
+    color:#be123c;
+
+}
+
+/* ==========================================================
+   Certificate Button
+========================================================== */
+
+.history-certificate-button{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:.45rem;
+
+    padding:.45rem .8rem;
+
+    border:1px solid #bbf7d0;
+
+    border-radius:.7rem;
+
+    background:#ecfdf5;
+
+    color:#065f46;
+
+    font-size:.72rem;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+
+}
+
+.history-certificate-button:hover{
+
+    background:#d1fae5;
+
+}
+
+.history-certificate-icon{
+
+    width:.9rem;
+
+    height:.9rem;
+
+}
+
+.history-no-certificate{
+
+    color:#94a3b8;
+
+    font-size:.75rem;
+
+}
+/* ==========================================================
+   Pagination
+========================================================== */
+
+.history-pagination{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding:1rem;
+
+    border-top:1px solid #f1f5f9;
+
+}
+
+.history-pagination-text{
+
+    font-size:.78rem;
+
+    font-weight:600;
+
+    color:#64748b;
+
+}
+
+.history-pagination-controls{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.4rem;
+
+}
+
+.history-pagination-button{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:2rem;
+
+    height:2rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:.65rem;
+
+    background:#ffffff;
+
+    color:#334155;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+
+}
+
+.history-pagination-button:hover{
+
+    background:#f8fafc;
+
+}
+
+.history-pagination-active{
+
+    background:#059669;
+
+    border-color:#059669;
+
+    color:#ffffff;
+
+    font-weight:800;
+
+}
+
+.history-pagination-disabled{
+
+    background:#f8fafc;
+
+    color:#94a3b8;
+
+    cursor:not-allowed;
+
+}
+
+.history-pagination-icon{
+
+    width:1rem;
+
+    height:1rem;
+
+}
+
+/* ==========================================================
+   Certificate Modal
+========================================================== */
+
+.certificate-modal-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:50;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:1rem;
+
+    background:rgba(15,23,42,.60);
+
+    backdrop-filter:blur(6px);
+
+}
+
+.certificate-modal{
+
+    position:relative;
+
+    overflow:hidden;
+
+    width:100%;
+
+    max-width:34rem;
+
+    padding:2rem;
+
+    border:4px solid #059669;
+
+    border-radius:1.75rem;
+
+    background:#ffffff;
+
+    text-align:center;
+
+    box-shadow:0 30px 60px rgba(15,23,42,.30);
+
+}
+
+.certificate-modal-glow{
+
+    position:absolute;
+
+    top:0;
+
+    right:0;
+
+    width:8rem;
+
+    height:8rem;
+
+    border-radius:999px;
+
+    background:rgba(16,185,129,.10);
+
+    filter:blur(40px);
+
+    pointer-events:none;
+
+}
+
+/* ==========================================================
+   Certificate Header
+========================================================== */
+
+.certificate-modal-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:.55rem;
+
+    font-size:.82rem;
+
+    font-weight:900;
+
+    text-transform:uppercase;
+
+    letter-spacing:.12em;
+
+    color:#047857;
+
+}
+
+.certificate-modal-award-icon{
+
+    width:1.25rem;
+
+    height:1.25rem;
+
+}
+
+.certificate-modal-title-section{
+
+    margin-top:1.5rem;
+
+}
+
+.certificate-title{
+
+    font-size:2rem;
+
+    font-weight:900;
+
+    color:#0f172a;
+
+}
+
+.certificate-subtitle{
+
+    margin-top:.35rem;
+
+    font-size:.8rem;
+
+    color:#64748b;
+
+}
+
+.certificate-recipient{
+
+    margin-top:.5rem;
+
+    font-size:1.45rem;
+
+    font-weight:900;
+
+    color:#047857;
+
+}
+
+/* ==========================================================
+   Certificate Details
+========================================================== */
+
+.certificate-details-card{
+
+    margin-top:1.75rem;
+
+    padding:1rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:1rem;
+
+    background:#f8fafc;
+
+}
+
+.certificate-label{
+
+    font-size:.78rem;
+
+    font-weight:600;
+
+    color:#475569;
+
+}
+
+.certificate-highlight{
+
+    margin-top:.45rem;
+
+    font-size:1.05rem;
+
+    font-weight:900;
+
+    color:#0f172a;
+
+}
+
+.certificate-meta{
+
+    margin-top:.65rem;
+
+    padding-top:.35rem;
+
+    font-size:.72rem;
+
+    color:#94a3b8;
+
+}
+
+/* ==========================================================
+   Modal Actions
+========================================================== */
+
+.certificate-modal-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    margin-top:1.75rem;
+
+}
+
+.certificate-close-button{
+
+    border:none;
+
+    background:transparent;
+
+    color:#64748b;
+
+    font-size:.82rem;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+    transition:color .25s ease;
+
+}
+
+.certificate-close-button:hover{
+
+    color:#334155;
+
+}
+
+.certificate-download-button{
+
+    background:#059669;
+
+    color:#ffffff;
+
+    font-weight:800;
+
+}
+
+.certificate-download-button:hover{
+
+    background:#047857;
+
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width:1024px){
+
+    .history-statistics-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .history-filter-container{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .history-search-wrapper{
+
+        width:100%;
+
+    }
+
+    .history-filter-group{
+
+        justify-content:space-between;
+
+    }
+
+    .history-pagination{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .certificate-modal-actions{
+
+        flex-direction:column-reverse;
+
+        align-items:stretch;
+
+    }
+
+    .certificate-download-button,
+
+    .certificate-close-button{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .history-title{
+
+        font-size:1.65rem;
+
+    }
+
+    .history-statistics-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .certificate-modal{
+
+        padding:1.5rem;
+
+    }
+
+    .certificate-title{
+
+        font-size:1.5rem;
+
+    }
+
+    .certificate-recipient{
+
+        font-size:1.2rem;
+
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .history-search-input,
+
+    .history-filter-select,
+
+    .history-table-row,
+
+    .history-certificate-button,
+
+    .history-pagination-button,
+
+    .certificate-close-button,
+
+    .certificate-download-button{
+
+        transition:none;
+
+    }
+
+}

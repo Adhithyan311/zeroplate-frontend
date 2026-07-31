@@ -1,0 +1,87 @@
+.greeting-section {
+  margin-bottom: 2.5rem;
+}
+
+.greeting-content {
+  max-width: 700px;
+}
+
+.greeting-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+
+  padding: 0.45rem 0.9rem;
+
+  border-radius: 999px;
+
+  background: #ecfdf5;
+  border: 1px solid #d1fae5;
+
+  color: #059669;
+
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  margin-bottom: 1rem;
+}
+
+.greeting-title {
+  margin: 0;
+
+  font-size: clamp(2rem, 3vw, 2.5rem);
+
+  font-weight: 800;
+
+  line-height: 1.15;
+
+  letter-spacing: -0.03em;
+
+  color: #0f172a;
+}
+
+.greeting-subtitle {
+  margin-top: 1rem;
+
+  max-width: 640px;
+
+  color: #64748b;
+
+  font-size: 1rem;
+
+  line-height: 1.75;
+
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .greeting-section {
+    margin-bottom: 2rem;
+  }
+
+  .greeting-title {
+    font-size: 1.8rem;
+  }
+
+  .greeting-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 480px) {
+  .greeting-title {
+    font-size: 1.55rem;
+  }
+
+  .greeting-badge {
+    font-size: 0.72rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .greeting-subtitle {
+    font-size: 0.9rem;
+  }
+}

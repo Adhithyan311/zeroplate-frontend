@@ -1,0 +1,440 @@
+/* ===========================================================
+   Incoming Donations Page
+=========================================================== */
+
+.incoming-page{
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+}
+
+/* ================= Header ================= */
+
+.incoming-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.incoming-title{
+    font-size:2rem;
+    font-weight:800;
+    color:#0f172a;
+    letter-spacing:-0.5px;
+}
+
+.incoming-subtitle{
+    margin-top:6px;
+    color:#64748b;
+    font-size:.95rem;
+    font-weight:500;
+}
+
+.pending-badge{
+    padding:.7rem 1rem;
+    border-radius:999px;
+    background:#ecfdf5;
+    border:1px solid #bbf7d0;
+    color:#047857;
+    font-size:.78rem;
+    font-weight:700;
+}
+
+/* ================= Search Card ================= */
+
+.incoming-search-card{
+    border-radius:22px !important;
+    border:1px solid #e2e8f0 !important;
+    box-shadow:0 6px 18px rgba(15,23,42,.05);
+}
+
+.incoming-search{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.search-box{
+    position:relative;
+    flex:1;
+    min-width:260px;
+    max-width:420px;
+}
+
+.search-icon{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    width:18px;
+    height:18px;
+    color:#94a3b8;
+}
+
+.search-input{
+    width:100%;
+    padding:12px 16px 12px 46px;
+    border-radius:14px;
+    border:1px solid #dbe2ea;
+    background:#f8fafc;
+    font-size:.9rem;
+    transition:.25s;
+}
+
+.search-input:focus{
+    outline:none;
+    border-color:#10b981;
+    background:white;
+    box-shadow:0 0 0 4px rgba(16,185,129,.12);
+}
+
+.filter-group{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.filter-select{
+    min-width:180px;
+    padding:11px 15px;
+    border-radius:14px;
+    border:1px solid #dbe2ea;
+    background:#f8fafc;
+    color:#334155;
+    font-weight:600;
+    transition:.25s;
+}
+
+.filter-select:focus{
+    outline:none;
+    border-color:#10b981;
+    background:white;
+}
+
+/* ================= Donation Grid ================= */
+
+.donations-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:22px;
+}
+
+/* ================= Donation Card ================= */
+
+.donation-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    background:white;
+    border-radius:22px;
+
+    border:1px solid #e2e8f0;
+
+    box-shadow:
+        0 8px 22px rgba(15,23,42,.05);
+
+    transition:.3s;
+}
+
+.donation-card:hover{
+    transform:translateY(-4px);
+    box-shadow:
+        0 18px 40px rgba(15,23,42,.10);
+}
+
+.donation-body{
+    padding:22px;
+}
+
+.donation-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.priority-badge{
+    padding:6px 12px;
+    border-radius:999px;
+    font-size:.72rem;
+    font-weight:700;
+}
+
+.priority-badge.high{
+    background:#fee2e2;
+    color:#b91c1c;
+}
+
+.priority-badge.medium{
+    background:#fef3c7;
+    color:#92400e;
+}
+
+.priority-badge.low{
+    background:#dcfce7;
+    color:#166534;
+}
+
+.expiry-text{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    color:#dc2626;
+    font-size:.78rem;
+    font-weight:700;
+}
+
+.expiry-icon{
+    width:15px;
+    height:15px;
+}
+/* ===========================================================
+   Food Information
+=========================================================== */
+
+.food-info{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    margin-bottom:18px;
+}
+
+.food-image{
+    width:72px;
+    height:72px;
+    object-fit:cover;
+    border-radius:16px;
+    border:1px solid #e2e8f0;
+    flex-shrink:0;
+}
+
+.food-title{
+    font-size:1.05rem;
+    font-weight:800;
+    color:#0f172a;
+    line-height:1.35;
+}
+
+.donor-name{
+    margin-top:6px;
+    color:#64748b;
+    font-size:.84rem;
+    font-weight:500;
+}
+
+.donor-name span{
+    color:#0f172a;
+    font-weight:700;
+}
+
+/* ===========================================================
+   Pickup Details
+=========================================================== */
+
+.pickup-card{
+    margin-top:18px;
+    padding:16px;
+    border-radius:16px;
+    background:#f8fafc;
+    border:1px solid #e2e8f0;
+}
+
+.pickup-row{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#334155;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.pickup-icon{
+    width:18px;
+    height:18px;
+    color:#10b981;
+    flex-shrink:0;
+}
+
+.quantity-text{
+    font-size:.84rem;
+    color:#64748b;
+}
+
+.quantity-text strong{
+    color:#0f172a;
+    margin-left:4px;
+}
+
+/* ===========================================================
+   Footer
+=========================================================== */
+
+.donation-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    padding:20px 22px;
+    border-top:1px solid #edf2f7;
+}
+
+.reject-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+
+    padding:11px 18px;
+
+    border:none;
+    border-radius:14px;
+
+    background:#f8fafc;
+    border:1px solid #e2e8f0;
+
+    color:#64748b;
+    font-weight:700;
+
+    cursor:pointer;
+    transition:.25s;
+}
+
+.reject-btn:hover{
+    background:#fff1f2;
+    border-color:#fecdd3;
+    color:#dc2626;
+}
+
+.approve-btn{
+    border-radius:14px !important;
+    padding:11px 18px !important;
+    font-weight:700 !important;
+    transition:.25s !important;
+}
+
+.approve-btn:hover{
+    transform:translateY(-2px);
+}
+
+.btn-icon{
+    width:17px;
+    height:17px;
+}
+
+/* ===========================================================
+   Approved Box
+=========================================================== */
+
+.approved-box{
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:16px;
+
+    padding:14px 18px;
+
+    border-radius:16px;
+
+    background:#ecfdf5;
+    border:1px solid #bbf7d0;
+}
+
+.approved-left{
+    display:flex;
+    align-items:center;
+    gap:8px;
+
+    color:#047857;
+    font-size:.86rem;
+    font-weight:700;
+}
+
+.approved-left svg{
+    width:18px;
+    height:18px;
+}
+
+.approved-user{
+    color:#065f46;
+    font-size:.82rem;
+    font-weight:700;
+}
+
+/* ===========================================================
+   Responsive
+=========================================================== */
+
+@media (max-width:768px){
+
+    .incoming-title{
+        font-size:1.65rem;
+    }
+
+    .incoming-search{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .search-box{
+        max-width:none;
+    }
+
+    .filter-group{
+        width:100%;
+        flex-direction:column;
+    }
+
+    .filter-select{
+        width:100%;
+    }
+
+    .donations-grid{
+        grid-template-columns:1fr;
+    }
+
+    .donation-footer{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .reject-btn,
+    .approve-btn{
+        width:100%;
+    }
+
+    .approved-box{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .food-info{
+        align-items:flex-start;
+    }
+
+    .food-image{
+        width:64px;
+        height:64px;
+    }
+
+    .food-title{
+        font-size:.95rem;
+    }
+
+    .pending-badge{
+        width:100%;
+        text-align:center;
+    }
+
+}

@@ -1,0 +1,932 @@
+/* ==========================================================
+   Available Missions Page
+========================================================== */
+
+.available-missions-page{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.75rem;
+
+    padding:.5rem 0;
+
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.missions-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1.5rem;
+
+    flex-wrap:wrap;
+
+}
+
+.missions-header-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.missions-title{
+
+    font-size:2rem;
+
+    font-weight:900;
+
+    line-height:1.15;
+
+    letter-spacing:-.03em;
+
+    color:#0f172a;
+
+}
+
+.missions-description{
+
+    margin-top:.35rem;
+
+    font-size:.92rem;
+
+    line-height:1.6;
+
+    font-weight:500;
+
+    color:#64748b;
+
+}
+
+.missions-count-wrapper{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.missions-count-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:.45rem 1rem;
+
+    border:1px solid #bbf7d0;
+
+    border-radius:999px;
+
+    background:#ecfdf5;
+
+    color:#047857;
+
+    font-size:.75rem;
+
+    font-weight:800;
+
+    letter-spacing:.02em;
+
+}
+
+/* ==========================================================
+   Filters Card
+========================================================== */
+
+.filters-card{
+
+    padding:1rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:1rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 10px rgba(15,23,42,.04);
+
+}
+
+.filters-container{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================================
+   Search
+========================================================== */
+
+.search-box{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:20rem;
+
+}
+
+.search-icon{
+
+    position:absolute;
+
+    left:.9rem;
+
+    top:50%;
+
+    width:1rem;
+
+    height:1rem;
+
+    color:#94a3b8;
+
+    transform:translateY(-50%);
+
+    pointer-events:none;
+
+}
+
+.search-input{
+
+    width:100%;
+
+    padding:.7rem 1rem .7rem 2.5rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:.85rem;
+
+    background:#f8fafc;
+
+    color:#0f172a;
+
+    font-size:.8rem;
+
+    font-weight:500;
+
+    transition:all .25s ease;
+
+}
+
+.search-input:focus{
+
+    outline:none;
+
+    background:#ffffff;
+
+    border-color:#10b981;
+
+}
+
+/* ==========================================================
+   Filters
+========================================================== */
+
+.filters-group{
+
+    display:flex;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:.75rem;
+
+}
+
+.filters-label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.45rem;
+
+    color:#475569;
+
+    font-size:.78rem;
+
+    font-weight:700;
+
+}
+
+.filter-icon{
+
+    width:.9rem;
+
+    height:.9rem;
+
+    color:#94a3b8;
+
+}
+
+.filter-select{
+
+    min-width:10rem;
+
+    padding:.7rem .9rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:.8rem;
+
+    background:#f8fafc;
+
+    color:#334155;
+
+    font-size:.78rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+
+}
+
+.filter-select:focus{
+
+    outline:none;
+
+    border-color:#10b981;
+
+    background:#ffffff;
+
+}
+
+.filters-divider{
+
+    width:1px;
+
+    height:1.8rem;
+
+    background:#e2e8f0;
+
+}
+
+.sort-group{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.45rem;
+
+}
+
+.sort-icon{
+
+    width:.9rem;
+
+    height:.9rem;
+
+    color:#94a3b8;
+
+}
+
+/* ==========================================================
+   Mission Grid
+========================================================== */
+
+.missions-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(360px,1fr));
+
+    gap:1.4rem;
+
+}
+
+/* ==========================================================
+   Mission Card
+========================================================== */
+
+.mission-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding:1.4rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:1rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 10px rgba(15,23,42,.04);
+
+    transition:all .25s ease;
+
+}
+
+.mission-card:hover{
+
+    border-color:#86efac;
+
+    box-shadow:0 10px 25px rgba(15,23,42,.08);
+
+}
+
+/* ==========================================================
+   Mission Header
+========================================================== */
+
+.mission-card-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    margin-bottom:1rem;
+
+}
+
+/* ==========================================================
+   Priority Badges
+========================================================== */
+
+.priority-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:.35rem .8rem;
+
+    border-radius:999px;
+
+    border:1px solid;
+
+    font-size:.72rem;
+
+    font-weight:800;
+
+}
+
+.priority-high{
+
+    background:#fff1f2;
+
+    color:#be123c;
+
+    border-color:#fecdd3;
+
+}
+
+.priority-medium{
+
+    background:#fffbeb;
+
+    color:#b45309;
+
+    border-color:#fde68a;
+
+}
+
+.priority-low{
+
+    background:#ecfdf5;
+
+    color:#047857;
+
+    border-color:#bbf7d0;
+
+}
+
+/* ==========================================================
+   Reward Badge
+========================================================== */
+
+.reward-badge{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.35rem;
+
+    padding:.35rem .75rem;
+
+    border:1px solid #fde68a;
+
+    border-radius:999px;
+
+    background:#fffbeb;
+
+    color:#b45309;
+
+    font-size:.75rem;
+
+    font-weight:800;
+
+}
+
+.reward-icon{
+
+    width:.9rem;
+
+    height:.9rem;
+
+}
+/* ==========================================================
+   Mission Title & Meta
+========================================================== */
+
+.mission-title{
+
+    margin-bottom:.35rem;
+
+    font-size:1.05rem;
+
+    font-weight:800;
+
+    line-height:1.4;
+
+    color:#0f172a;
+
+}
+
+.mission-meta{
+
+    margin-bottom:1rem;
+
+    font-size:.8rem;
+
+    line-height:1.6;
+
+    color:#64748b;
+
+    font-weight:500;
+
+}
+
+.donor-name{
+
+    margin-left:.25rem;
+
+    color:#0f172a;
+
+    font-weight:700;
+
+}
+
+.mission-expiry{
+
+    margin-left:.25rem;
+
+    color:#dc2626;
+
+    font-weight:700;
+
+}
+
+/* ==========================================================
+   Location Card
+========================================================== */
+
+.locations-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.85rem;
+
+    padding:1rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:.9rem;
+
+    background:#f8fafc;
+
+}
+
+.location-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:.75rem;
+
+}
+
+.location-icon{
+
+    width:1rem;
+
+    height:1rem;
+
+    flex-shrink:0;
+
+    margin-top:.2rem;
+
+}
+
+.pickup-icon{
+
+    color:#059669;
+
+}
+
+.drop-icon{
+
+    color:#0284c7;
+
+}
+
+.location-label{
+
+    display:block;
+
+    margin-bottom:.2rem;
+
+    font-size:.68rem;
+
+    font-weight:800;
+
+    letter-spacing:.06em;
+
+    text-transform:uppercase;
+
+    color:#94a3b8;
+
+}
+
+.location-value{
+
+    display:block;
+
+    font-size:.82rem;
+
+    font-weight:600;
+
+    line-height:1.5;
+
+    color:#0f172a;
+
+}
+
+/* ==========================================================
+   Mission Footer
+========================================================== */
+
+.mission-footer{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.9rem;
+
+    padding-top:1rem;
+
+    border-top:1px solid #f1f5f9;
+
+}
+
+.mission-stats{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    font-size:.78rem;
+
+    font-weight:600;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+   Accept Button
+========================================================== */
+
+.accept-button{
+
+    width:100%;
+
+    justify-content:center;
+
+    height:2.6rem;
+
+    font-size:.82rem;
+
+    font-weight:800;
+
+}
+
+.accept-button-primary{
+
+    background:#059669;
+
+    color:#ffffff;
+
+}
+
+.accept-button-primary:hover{
+
+    background:#047857;
+
+}
+
+.accept-button-success{
+
+    background:#dcfce7;
+
+    color:#047857;
+
+    border:1px solid #bbf7d0;
+
+}
+
+/* ==========================================================
+   Pagination
+========================================================== */
+
+.pagination-section{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    padding-top:1rem;
+
+    border-top:1px solid #e2e8f0;
+
+}
+
+.pagination-info{
+
+    font-size:.8rem;
+
+    font-weight:500;
+
+    color:#64748b;
+
+}
+
+.pagination-controls{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.4rem;
+
+}
+
+.pagination-button{
+
+    width:2rem;
+
+    height:2rem;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:.65rem;
+
+    background:#ffffff;
+
+    color:#334155;
+
+    font-size:.78rem;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:all .25s ease;
+
+}
+
+.pagination-button:hover{
+
+    background:#f8fafc;
+
+}
+
+.pagination-active{
+
+    background:#059669;
+
+    border-color:#059669;
+
+    color:#ffffff;
+
+}
+
+.pagination-disabled{
+
+    background:#f8fafc;
+
+    color:#94a3b8;
+
+    cursor:not-allowed;
+
+}
+
+.pagination-icon{
+
+    width:.9rem;
+
+    height:.9rem;
+
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width:1024px){
+
+    .filters-container{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .search-box{
+
+        max-width:100%;
+
+    }
+
+    .filters-group{
+
+        width:100%;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .missions-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .missions-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .mission-stats{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:.35rem;
+
+    }
+
+    .pagination-section{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .missions-title{
+
+        font-size:1.65rem;
+
+    }
+
+    .filters-group{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .filter-select{
+
+        width:100%;
+
+        min-width:unset;
+
+    }
+
+    .filters-divider{
+
+        display:none;
+
+    }
+
+    .mission-card{
+
+        padding:1rem;
+
+    }
+
+    .mission-card-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .reward-badge{
+
+        align-self:flex-start;
+
+    }
+
+    .pagination-controls{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .mission-card,
+
+    .search-input,
+
+    .filter-select,
+
+    .pagination-button,
+
+    .accept-button{
+
+        transition:none;
+
+    }
+
+}

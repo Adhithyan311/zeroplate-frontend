@@ -1,0 +1,146 @@
+/* ===============================
+   How It Works Section
+================================ */
+
+.how-it-works{
+    padding:120px 0;
+    background:#ffffff;
+}
+
+.how-container{
+    max-width:1400px;
+    margin:auto;
+    padding:0 40px;
+}
+
+/* ===============================
+   Header
+================================ */
+
+.how-header{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.how-subtitle{
+    color:#15803D;
+    font-weight:600;
+    font-size:18px;
+}
+
+.how-title{
+    margin-top:14px;
+    font-size:48px;
+    font-weight:800;
+    color:#1F2937;
+}
+
+.how-description{
+    margin:24px auto 0;
+    max-width:650px;
+    color:#6B7280;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* ===============================
+   Cards
+================================ */
+
+.how-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:32px;
+}
+
+.how-card{
+    background:#FFFDF8;
+    border-radius:24px;
+    padding:36px 30px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+    transition:.35s;
+}
+
+.how-card:hover{
+    box-shadow:0 20px 55px rgba(0,0,0,.12);
+}
+
+.how-card h3{
+    margin-top:28px;
+    font-size:24px;
+    color:#1F2937;
+}
+
+.how-card p{
+    margin-top:18px;
+    color:#6B7280;
+    line-height:1.8;
+}
+
+/* ===============================
+   Icons
+================================ */
+
+.how-icon{
+    width:72px;
+    height:72px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:20px;
+
+    color:white;
+    font-size:28px;
+}
+
+.green{
+    background:#16A34A;
+}
+
+.blue{
+    background:#2563EB;
+}
+
+.orange{
+    background:#F97316;
+}
+
+.pink{
+    background:#EC4899;
+}
+
+/* ===============================
+   Responsive
+================================ */
+
+@media (max-width:1024px){
+
+    .how-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media (max-width:768px){
+
+    .how-it-works{
+        padding:80px 0;
+    }
+
+    .how-title{
+        font-size:36px;
+    }
+
+    .how-grid{
+        grid-template-columns:1fr;
+    }
+
+    .how-container{
+        padding:0 24px;
+    }
+
+}

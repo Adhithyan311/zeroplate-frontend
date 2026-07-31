@@ -1,0 +1,587 @@
+/* ===========================================================
+   Volunteer Management Page
+=========================================================== */
+
+.volunteer-page{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.75rem;
+
+    padding:.5rem 0;
+}
+
+/* ===========================================================
+   Header
+=========================================================== */
+
+.page-header{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    justify-content:space-between;
+
+    gap:1.5rem;
+
+    flex-wrap:wrap;
+}
+
+.page-header-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.4rem;
+}
+
+.page-title{
+
+    font-size:1.9rem;
+
+    font-weight:800;
+
+    color:#0f172a;
+
+    letter-spacing:-0.03em;
+
+    line-height:1.1;
+}
+
+.page-description{
+
+    font-size:.92rem;
+
+    color:#64748b;
+
+    font-weight:500;
+
+    line-height:1.6;
+
+    max-width:760px;
+}
+
+.onboard-button{
+
+    background:#059669 !important;
+
+    color:#fff !important;
+
+    font-weight:700 !important;
+
+    font-size:.78rem !important;
+}
+
+.onboard-button:hover{
+
+    background:#047857 !important;
+}
+
+/* ===========================================================
+   Search Card
+=========================================================== */
+
+.search-card{
+
+    padding:1rem !important;
+
+    border-radius:1rem !important;
+}
+
+.search-wrapper{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:380px;
+}
+
+.search-icon{
+
+    position:absolute;
+
+    left:14px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:16px;
+
+    height:16px;
+
+    color:#94a3b8;
+}
+
+.search-input{
+
+    width:100%;
+
+    padding:.72rem .95rem .72rem 2.5rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:.9rem;
+
+    background:#f8fafc;
+
+    font-size:.8rem;
+
+    font-weight:500;
+
+    color:#0f172a;
+
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease,
+        background .25s ease;
+}
+
+.search-input::placeholder{
+
+    color:#94a3b8;
+}
+
+.search-input:focus{
+
+    outline:none;
+
+    border-color:#10b981;
+
+    background:#fff;
+
+    box-shadow:0 0 0 4px rgba(16,185,129,.12);
+}
+
+/* ===========================================================
+   Volunteers Grid
+=========================================================== */
+
+.volunteer-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap:1.3rem;
+}
+
+/* ===========================================================
+   Volunteer Card
+=========================================================== */
+
+.volunteer-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    background:#fff;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:1.35rem;
+
+    padding:1.3rem;
+
+    box-shadow:
+        0 6px 18px rgba(15,23,42,.05);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+}
+
+.volunteer-card:hover{
+
+    border-color:#d1fae5;
+
+    box-shadow:
+        0 18px 36px rgba(15,23,42,.08);
+}
+
+.volunteer-card-body{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1rem;
+}
+
+/* ===========================================================
+   Card Header
+=========================================================== */
+
+.volunteer-card-top{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+}
+
+.status-badge{
+
+    padding:.35rem .75rem;
+
+    border-radius:999px;
+
+    font-size:.68rem;
+
+    font-weight:700;
+
+    border:1px solid transparent;
+}
+
+.status-available{
+
+    background:#dcfce7;
+
+    color:#166534;
+
+    border-color:#bbf7d0;
+}
+
+.status-mission{
+
+    background:#fef3c7;
+
+    color:#92400e;
+
+    border-color:#fde68a;
+}
+
+.status-offline{
+
+    background:#f1f5f9;
+
+    color:#475569;
+
+    border-color:#e2e8f0;
+}
+
+.rating-badge{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.3rem;
+
+    font-size:.76rem;
+
+    font-weight:700;
+
+    color:#d97706;
+}
+
+.rating-icon{
+
+    width:15px;
+
+    height:15px;
+
+    fill:#f59e0b;
+
+    color:#f59e0b;
+}
+/* ===========================================================
+   Volunteer Profile
+=========================================================== */
+
+.volunteer-profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.9rem;
+}
+
+.volunteer-avatar{
+
+    width:3.25rem;
+
+    height:3.25rem;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    flex-shrink:0;
+
+    border:2px solid #f1f5f9;
+
+    box-shadow:0 4px 10px rgba(15,23,42,.08);
+}
+
+.volunteer-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.2rem;
+
+    min-width:0;
+}
+
+.volunteer-name{
+
+    font-size:1.05rem;
+
+    font-weight:800;
+
+    color:#0f172a;
+
+    line-height:1.2;
+}
+
+.volunteer-vehicle{
+
+    font-size:.8rem;
+
+    color:#64748b;
+
+    font-weight:500;
+}
+
+.vehicle-name{
+
+    margin-left:.3rem;
+
+    color:#1e293b;
+
+    font-weight:700;
+}
+
+/* ===========================================================
+   Statistics
+=========================================================== */
+
+.volunteer-stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,minmax(0,1fr));
+
+    gap:.75rem;
+
+    padding:1rem;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:1rem;
+
+    background:#f8fafc;
+}
+
+.stat-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.35rem;
+}
+
+.stat-label{
+
+    font-size:.62rem;
+
+    font-weight:800;
+
+    letter-spacing:.08em;
+
+    text-transform:uppercase;
+
+    color:#94a3b8;
+}
+
+.stat-value{
+
+    font-size:.95rem;
+
+    font-weight:800;
+
+    color:#0f172a;
+}
+
+.stat-value.success{
+
+    color:#059669;
+}
+
+/* ===========================================================
+   Card Footer
+=========================================================== */
+
+.volunteer-card-footer{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:1rem;
+
+    margin-top:1.2rem;
+
+    padding-top:1rem;
+
+    border-top:1px solid #e2e8f0;
+}
+
+.contact-number{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.45rem;
+
+    font-size:.74rem;
+
+    font-weight:600;
+
+    color:#64748b;
+}
+
+.contact-icon{
+
+    width:14px;
+
+    height:14px;
+
+    color:#94a3b8;
+}
+
+.assign-button{
+
+    background:#059669 !important;
+
+    color:#ffffff !important;
+
+    font-size:.75rem !important;
+
+    font-weight:700 !important;
+}
+
+.assign-button:hover{
+
+    background:#047857 !important;
+}
+
+/* ===========================================================
+   Responsive
+=========================================================== */
+
+@media (max-width:1024px){
+
+    .volunteer-grid{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .volunteer-page{
+
+        gap:1.5rem;
+    }
+
+    .page-title{
+
+        font-size:1.65rem;
+    }
+
+    .page-description{
+
+        font-size:.85rem;
+    }
+
+    .search-wrapper{
+
+        max-width:100%;
+    }
+
+    .volunteer-card{
+
+        padding:1.1rem;
+    }
+
+    .volunteer-card-footer{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+    }
+
+    .assign-button{
+
+        width:100%;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .volunteer-profile{
+
+        align-items:flex-start;
+    }
+
+    .volunteer-avatar{
+
+        width:3rem;
+
+        height:3rem;
+    }
+
+    .volunteer-name{
+
+        font-size:.95rem;
+    }
+
+    .volunteer-stats{
+
+        grid-template-columns:1fr;
+
+        gap:.75rem;
+    }
+
+}
+
+/* ===========================================================
+   Accessibility
+=========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .volunteer-card{
+
+        transition:none;
+    }
+
+    .volunteer-card:hover{
+
+        transform:none;
+    }
+
+}

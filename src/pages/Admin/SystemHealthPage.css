@@ -1,0 +1,331 @@
+/* ==========================================================
+   System Health Page
+========================================================== */
+
+.system-health-page{
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+    padding:.5rem 0;
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.system-health-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.system-health-title{
+    display:flex;
+    align-items:center;
+    gap:.6rem;
+
+    font-size:1.9rem;
+    font-weight:800;
+    letter-spacing:-0.02em;
+
+    color:#0f172a;
+}
+
+.system-health-title-icon{
+    width:1.75rem;
+    height:1.75rem;
+    color:#059669;
+}
+
+.system-health-description{
+    margin-top:.35rem;
+
+    font-size:.875rem;
+    font-weight:500;
+
+    color:#64748b;
+}
+
+.system-health-refresh-button{
+    align-self:flex-start;
+
+    font-size:.75rem;
+    font-weight:700;
+}
+
+/* ==========================================================
+   Overview Banner
+========================================================== */
+
+.system-health-banner{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    justify-content:space-between;
+    align-items:flex-start;
+
+    padding:1.25rem;
+
+    border:1px solid #a7f3d0;
+    border-radius:1.5rem;
+
+    background:#ecfdf5;
+
+    color:#064e3b;
+}
+
+.system-health-banner-content{
+    display:flex;
+    align-items:center;
+    gap:1rem;
+}
+
+.system-health-banner-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    width:3.5rem;
+    height:3.5rem;
+
+    border-radius:1rem;
+
+    background:#059669;
+
+    color:#ffffff;
+
+    flex-shrink:0;
+}
+
+.system-health-banner-shield{
+    width:1.5rem;
+    height:1.5rem;
+}
+
+.system-health-banner-title{
+    font-size:1rem;
+    font-weight:800;
+
+    color:#0f172a;
+}
+
+.system-health-banner-description{
+    margin-top:.3rem;
+
+    font-size:.75rem;
+    font-weight:500;
+
+    color:#047857;
+}
+
+.system-health-banner-latency{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    align-self:flex-start;
+
+    padding:.35rem .9rem;
+
+    border:1px solid #a7f3d0;
+    border-radius:999px;
+
+    background:#ffffff;
+
+    font-size:.75rem;
+    font-weight:800;
+
+    color:#065f46;
+}
+
+/* ==========================================================
+   Table Card
+========================================================== */
+
+.system-health-table-card{
+    overflow:hidden;
+
+    padding:0;
+
+    border:1px solid #e2e8f0;
+    border-radius:1rem;
+
+    background:#ffffff;
+
+    box-shadow:0 2px 6px rgba(15,23,42,.05);
+}
+
+.system-health-table-wrapper{
+    overflow-x:auto;
+}
+
+.system-health-table{
+    width:100%;
+    min-width:900px;
+
+    border-collapse:collapse;
+
+    font-size:.75rem;
+}
+
+.system-health-table-head{
+    background:#f8fafc;
+
+    border-bottom:1px solid #e2e8f0;
+
+    color:#64748b;
+
+    font-size:.625rem;
+    font-weight:800;
+
+    text-transform:uppercase;
+    letter-spacing:.08em;
+}
+
+.system-health-table-head th{
+    padding:.95rem 1rem;
+    text-align:left;
+}
+
+.system-health-uptime-header{
+    text-align:right !important;
+}
+/* ==========================================================
+   Table Body
+========================================================== */
+
+.system-health-table-body{
+    font-weight:500;
+    color:#334155;
+}
+
+.system-health-table-row{
+    transition:background-color .25s ease;
+}
+
+.system-health-table-row:hover{
+    background:#f8fafc;
+}
+
+.system-health-cell{
+    padding:.95rem 1rem;
+    vertical-align:middle;
+}
+
+/* ==========================================================
+   Cell Styles
+========================================================== */
+
+.system-health-service{
+    font-size:.875rem;
+    font-weight:800;
+    color:#0f172a;
+}
+
+.system-health-status{
+    display:inline-flex;
+    align-items:center;
+    gap:.35rem;
+
+    font-weight:700;
+    color:#047857;
+}
+
+.system-health-status-icon{
+    width:.9rem;
+    height:.9rem;
+
+    color:#059669;
+    flex-shrink:0;
+}
+
+.system-health-latency{
+    font-weight:700;
+    color:#1e293b;
+    white-space:nowrap;
+}
+
+.system-health-load{
+    font-weight:600;
+    color:#475569;
+}
+
+.system-health-uptime{
+    text-align:right;
+
+    font-weight:800;
+    color:#047857;
+
+    white-space:nowrap;
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (min-width:640px){
+
+    .system-health-banner{
+        flex-direction:row;
+        align-items:center;
+    }
+
+    .system-health-banner-latency{
+        align-self:center;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .system-health-header{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .system-health-title{
+        font-size:1.6rem;
+    }
+
+    .system-health-banner-content{
+        align-items:flex-start;
+    }
+
+}
+
+@media (max-width:640px){
+
+    .system-health-table{
+        min-width:850px;
+    }
+
+    .system-health-banner-content{
+        flex-direction:column;
+    }
+
+    .system-health-banner-icon{
+        width:3rem;
+        height:3rem;
+    }
+
+    .system-health-banner-shield{
+        width:1.3rem;
+        height:1.3rem;
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .system-health-table-row,
+    .system-health-refresh-button{
+        transition:none;
+    }
+
+}

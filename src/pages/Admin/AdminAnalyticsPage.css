@@ -1,0 +1,447 @@
+/* ==========================================================
+   Admin Analytics Page
+========================================================== */
+
+.admin-analytics-page{
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+    padding:.5rem 0;
+}
+
+/* ==========================================================
+   Header
+========================================================== */
+
+.admin-analytics-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.admin-analytics-title{
+    display:flex;
+    align-items:center;
+    gap:.6rem;
+    font-size:1.9rem;
+    font-weight:800;
+    letter-spacing:-0.02em;
+    color:#0f172a;
+}
+
+.admin-analytics-title-icon{
+    width:1.75rem;
+    height:1.75rem;
+    color:#059669;
+}
+
+.admin-analytics-description{
+    margin-top:.35rem;
+    font-size:.875rem;
+    font-weight:500;
+    color:#64748b;
+}
+
+/* ==========================================================
+   Header Actions
+========================================================== */
+
+.admin-analytics-actions{
+    display:flex;
+    align-items:center;
+    gap:.75rem;
+    flex-wrap:wrap;
+}
+
+.admin-analytics-timeframe{
+    display:flex;
+    align-items:center;
+    gap:.25rem;
+    padding:.25rem;
+    background:#f1f5f9;
+    border:1px solid #e2e8f0;
+    border-radius:.9rem;
+}
+
+.admin-analytics-time-button{
+    padding:.45rem .9rem;
+    border:none;
+    background:transparent;
+    border-radius:.7rem;
+    cursor:pointer;
+    font-size:.75rem;
+    font-weight:700;
+    color:#64748b;
+    transition:all .25s ease;
+}
+
+.admin-analytics-time-button:hover{
+    color:#0f172a;
+}
+
+.admin-analytics-time-button-active{
+    background:#ffffff;
+    color:#065f46;
+    border:1px solid #e2e8f0;
+    box-shadow:0 2px 8px rgba(15,23,42,.06);
+}
+
+.admin-analytics-export-button{
+    font-size:.75rem;
+    font-weight:700;
+    background:#ffffff;
+}
+
+/* ==========================================================
+   Summary Cards
+========================================================== */
+
+.admin-analytics-summary-grid{
+    display:grid;
+    grid-template-columns:repeat(1,minmax(0,1fr));
+    gap:1rem;
+}
+
+.admin-analytics-summary-card{
+    background:#ffffff;
+    border:1px solid #e2e8f0;
+    border-radius:1rem;
+    box-shadow:0 1px 2px rgba(15,23,42,.05);
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.admin-analytics-summary-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 12px 28px rgba(15,23,42,.08);
+}
+
+.admin-analytics-summary-label{
+    display:block;
+    margin-bottom:.3rem;
+    font-size:.75rem;
+    font-weight:600;
+    color:#64748b;
+}
+
+.admin-analytics-summary-value{
+    font-size:1.7rem;
+    font-weight:900;
+    color:#0f172a;
+}
+
+.admin-analytics-summary-growth{
+    margin-top:.35rem;
+    font-size:.75rem;
+    font-weight:700;
+}
+
+.admin-analytics-growth-green{
+    color:#059669;
+}
+
+.admin-analytics-growth-amber{
+    color:#d97706;
+}
+
+.admin-analytics-growth-teal{
+    color:#0f766e;
+}
+
+.admin-analytics-text-emerald{
+    color:#059669;
+}
+
+.admin-analytics-text-amber{
+    color:#d97706;
+}
+
+.admin-analytics-text-teal{
+    color:#0f766e;
+}
+
+/* ==========================================================
+   Analytics Grid
+========================================================== */
+
+.admin-analytics-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:1.5rem;
+    align-items:flex-start;
+}
+
+.admin-analytics-chart-column{
+    display:flex;
+    flex-direction:column;
+}
+
+.admin-analytics-distribution-column{
+    display:flex;
+    flex-direction:column;
+}
+
+/* ==========================================================
+   Shared Cards
+========================================================== */
+
+.admin-analytics-chart-card{
+    padding:1.25rem;
+    background:#ffffff;
+    border:1px solid #e2e8f0;
+    border-radius:1rem;
+    box-shadow:0 2px 6px rgba(15,23,42,.06);
+}
+
+.admin-analytics-card-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:.9rem;
+    padding:0 0 .75rem;
+    border-bottom:1px solid #f1f5f9;
+}
+
+.admin-analytics-card-title{
+    font-size:1rem;
+    font-weight:800;
+    color:#0f172a;
+}
+
+/* ==========================================================
+   Chart Area
+========================================================== */
+
+.admin-analytics-chart-area{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    height:16rem;
+    padding:1rem;
+    background:#f8fafc;
+    border:1px solid #f1f5f9;
+    border-radius:1rem;
+}
+
+.admin-analytics-chart-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:.75rem;
+    font-weight:700;
+    color:#94a3b8;
+}
+
+.admin-analytics-bar-chart{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:.75rem;
+    flex:1;
+    margin-top:1rem;
+    padding:1rem 1rem 0;
+    border-bottom:1px solid #e2e8f0;
+}
+/* ==========================================================
+   Monthly Growth Bars
+========================================================== */
+
+.admin-analytics-bar-item{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:.35rem;
+}
+
+.admin-analytics-bar{
+    position:relative;
+    width:100%;
+    max-width:32px;
+    background:#059669;
+    border-radius:.6rem .6rem 0 0;
+    transition:
+        background .25s ease,
+        transform .25s ease;
+}
+
+.admin-analytics-bar:hover{
+    background:#10b981;
+    transform:translateY(-2px);
+}
+
+.admin-analytics-bar-tooltip{
+    position:absolute;
+    top:-1.8rem;
+    left:50%;
+    transform:translateX(-50%);
+    padding:.2rem .45rem;
+    border-radius:.35rem;
+    background:#0f172a;
+    color:#ffffff;
+    font-size:9px;
+    font-weight:700;
+    white-space:nowrap;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .25s ease;
+}
+
+.admin-analytics-bar:hover
+.admin-analytics-bar-tooltip{
+    opacity:1;
+}
+
+.admin-analytics-bar-label{
+    font-size:10px;
+    font-weight:700;
+    color:#64748b;
+}
+
+/* ==========================================================
+   Distribution Section
+========================================================== */
+
+.admin-analytics-distribution-list{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    padding-top:.5rem;
+}
+
+.admin-analytics-distribution-item{
+    display:flex;
+    flex-direction:column;
+    gap:.35rem;
+}
+
+.admin-analytics-distribution-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:.75rem;
+    font-weight:700;
+    color:#334155;
+}
+
+.admin-analytics-distribution-count{
+    font-weight:800;
+    color:#0f172a;
+}
+
+/* ==========================================================
+   Progress Bars
+========================================================== */
+
+.admin-analytics-progress-track{
+    width:100%;
+    height:.5rem;
+    overflow:hidden;
+    border-radius:999px;
+    background:#e2e8f0;
+}
+
+.admin-analytics-progress-fill{
+    height:100%;
+    border-radius:999px;
+    transition:width .35s ease;
+}
+
+.admin-analytics-progress-emerald{
+    background:#059669;
+}
+
+.admin-analytics-progress-teal{
+    background:#0f766e;
+}
+
+.admin-analytics-progress-amber{
+    background:#f59e0b;
+}
+
+.admin-analytics-progress-sky{
+    background:#0ea5e9;
+}
+
+/* ==========================================================
+   Responsive Layout
+========================================================== */
+
+@media (min-width:640px){
+
+    .admin-analytics-summary-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+}
+
+@media (min-width:1024px){
+
+    .admin-analytics-summary-grid{
+        grid-template-columns:repeat(4,minmax(0,1fr));
+    }
+
+    .admin-analytics-grid{
+        grid-template-columns:7fr 5fr;
+    }
+
+}
+
+@media (max-width:768px){
+
+    .admin-analytics-title{
+        font-size:1.55rem;
+    }
+
+    .admin-analytics-header{
+        flex-direction:column;
+    }
+
+    .admin-analytics-actions{
+        width:100%;
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .admin-analytics-timeframe{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+}
+
+@media (max-width:640px){
+
+    .admin-analytics-chart-area{
+        height:auto;
+        min-height:16rem;
+    }
+
+    .admin-analytics-bar-chart{
+        gap:.45rem;
+        padding:1rem .5rem 0;
+    }
+
+    .admin-analytics-bar{
+        max-width:24px;
+    }
+
+}
+
+/* ==========================================================
+   Accessibility
+========================================================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    .admin-analytics-summary-card,
+    .admin-analytics-bar,
+    .admin-analytics-progress-fill,
+    .admin-analytics-time-button{
+        transition:none;
+    }
+
+}

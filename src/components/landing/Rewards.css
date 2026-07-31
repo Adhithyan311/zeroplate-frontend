@@ -1,0 +1,187 @@
+/* ======================================
+            Rewards Section
+====================================== */
+
+.rewards{
+    padding:120px 0;
+    background:#ffffff;
+}
+
+.rewards-container{
+    max-width:1400px;
+    margin:auto;
+    padding:0 40px;
+}
+
+/* ======================================
+               Header
+====================================== */
+
+.rewards-header{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.rewards-subtitle{
+    color:#15803D;
+    font-size:18px;
+    font-weight:600;
+}
+
+.rewards-title{
+    margin-top:14px;
+    font-size:48px;
+    font-weight:800;
+    color:#1F2937;
+}
+
+.rewards-description{
+    margin:24px auto 0;
+    max-width:700px;
+    font-size:18px;
+    color:#6B7280;
+    line-height:1.8;
+}
+
+/* ======================================
+            Progress Card
+====================================== */
+
+.progress-card{
+    background:linear-gradient(135deg,#16A34A,#059669);
+    border-radius:24px;
+    padding:36px;
+    margin-bottom:70px;
+    color:#ffffff;
+    box-shadow:0 18px 45px rgba(0,0,0,.12);
+}
+
+.progress-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.progress-header h3{
+    font-size:28px;
+    font-weight:700;
+}
+
+.progress-header span{
+    font-size:22px;
+    font-weight:600;
+}
+
+.progress-bar{
+    width:100%;
+    height:18px;
+    background:rgba(255,255,255,.35);
+    border-radius:999px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    width:65%;
+    height:100%;
+    background:#ffffff;
+    border-radius:999px;
+}
+
+/* ======================================
+            Reward Cards
+====================================== */
+
+.rewards-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.reward-card{
+    background:#FFFDF7;
+    border-radius:24px;
+    padding:36px 28px;
+    text-align:center;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.reward-card:hover{
+    box-shadow:0 18px 45px rgba(0,0,0,.12);
+}
+
+.reward-icon{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin-bottom:20px;
+
+    font-size:56px;
+    color:#15803D;
+}
+
+.reward-card h3{
+    font-size:24px;
+    font-weight:700;
+    color:#1F2937;
+}
+
+.reward-card p{
+    margin-top:14px;
+    color:#6B7280;
+    font-size:17px;
+}
+
+/* ======================================
+             Responsive
+====================================== */
+
+@media (max-width:1024px){
+
+    .rewards-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media (max-width:768px){
+
+    .rewards{
+        padding:80px 0;
+    }
+
+    .rewards-container{
+        padding:0 24px;
+    }
+
+    .rewards-title{
+        font-size:36px;
+    }
+
+    .progress-card{
+        padding:28px;
+    }
+
+    .progress-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:12px;
+    }
+
+    .progress-header h3{
+        font-size:24px;
+    }
+
+    .progress-header span{
+        font-size:18px;
+    }
+
+    .rewards-grid{
+        grid-template-columns:1fr;
+    }
+
+}
